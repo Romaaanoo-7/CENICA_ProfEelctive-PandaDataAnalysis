@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Time,Branch_Location,Cashier_Name,Item_Name,Category,Unit_Price,Quantity,Total_Price,Payment_Method,Customer_Rating
+TXN-10000,2026-03-24,12:28:47,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Security Bank,3
+TXN-10001,2026-03-19,18:18:54,Taguig,Mark,Onion Rings,Side,75.0,3,225.0,GoTyme,1
+TXN-10002,2026-01-15,22:52:45,Manila,Mark,Chicken Sandwich,Food,120.0,3,360.0,GCash,3
+TXN-10003,2026-01-13,22:03:31,Manila,Mark,Onion Rings,Side,75.0,1,75.0,GoTyme,1
+TXN-10004,2026-01-19,20:31:04,Manila,David,Classic Burger,Food,100.0,3,300.0,GCash,1
+TXN-10005,2026-03-28,15:39:39,Taguig,Jessica,Double Cheeseburger,Food,150.0,1,150.0,Cash,5
+TXN-10006,2026-04-03,12:18:10,Manila,David,Chicken Sandwich,Food,120.0,1,120.0,Cash,3
+TXN-10007,2026-02-19,12:48:19,Manila,Jessica,Iced Tea,Beverage,50.0,4,200.0,GoTyme,4
+TXN-10008,2026-02-07,12:24:50,Manila,David,Iced Tea,Beverage,50.0,2,100.0,GoTyme,3
+TXN-10009,2026-01-21,14:52:50,Taguig,David,Classic Burger,Food,100.0,2,200.0,Cash,5
+TXN-10010,2026-03-17,15:05:03,Manila,Maria,Classic Burger,Food,100.0,3,300.0,GCash,1
+TXN-10011,2026-01-02,22:35:01,Manila,John,Chicken Sandwich,Food,120.0,3,360.0,Cash,5
+TXN-10012,2026-01-05,19:27:01,Manila,David,Onion Rings,Side,75.0,4,300.0,GoTyme,2
+TXN-10013,2026-02-16,12:57:00,Manila,Maria,Coke Regular,Beverage,45.0,4,180.0,Cash,2
+TXN-10014,2026-02-19,21:02:25,Taguig,Sarah,Iced Tea,Beverage,50.0,4,200.0,GoTyme,4
+TXN-10015,2026-04-04,11:41:20,Manila,John,Iced Tea,Beverage,50.0,1,50.0,GoTyme,5
+TXN-10016,2026-01-25,17:13:26,Taguig,David,Classic Burger,Food,100.0,4,400.0,Cash,4
+TXN-10017,2026-04-06,13:16:40,Taguig,Mark,Large Fries,Side,65.0,4,260.0,GCash,4
+TXN-10018,2026-03-29,13:26:58,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,Security Bank,2
+TXN-10019,2026-03-03,14:10:09,Manila,Sarah,Coke Regular,Beverage,45.0,4,180.0,Cash,4
+TXN-10020,2026-04-10,11:42:59,Taguig,Maria,Onion Rings,Side,75.0,1,75.0,Security Bank,2
+TXN-10021,2026-03-07,22:39:33,Manila,Sarah,Onion Rings,Side,75.0,1,75.0,Cash,1
+TXN-10022,2026-01-28,13:18:07,Taguig,John,Large Fries,Side,65.0,3,195.0,Security Bank,5
+TXN-10023,2026-01-28,14:12:58,Taguig,David,Iced Tea,Beverage,50.0,4,200.0,GCash,4
+TXN-10024,2026-01-31,16:11:34,Taguig,David,Classic Burger,Food,100.0,4,400.0,GCash,2
+TXN-10025,2026-03-22,19:19:05,Taguig,Mark,Onion Rings,Side,75.0,1,75.0,Cash,3
+TXN-10026,2026-03-06,20:11:50,Taguig,Maria,Coke Regular,Beverage,45.0,4,180.0,GoTyme,4
+TXN-10027,2026-04-01,16:07:52,Taguig,Mark,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,1
+TXN-10028,2026-02-14,19:15:56,Taguig,Sarah,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10029,2026-04-10,14:03:41,Taguig,Mark,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,3
+TXN-10030,2026-01-09,16:16:15,Manila,John,Double Cheeseburger,Food,150.0,3,450.0,GoTyme,2
+TXN-10031,2026-01-04,12:55:16,Manila,David,Iced Tea,Beverage,50.0,2,100.0,GCash,4
+TXN-10032,2026-03-23,13:28:06,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,Cash,2
+TXN-10033,2026-02-18,22:14:45,Taguig,Mark,Large Fries,Side,65.0,1,65.0,Cash,1
+TXN-10034,2026-03-22,13:00:39,Taguig,Maria,Onion Rings,Side,75.0,4,300.0,GCash,2
+TXN-10035,2026-01-24,22:24:18,Manila,John,Chicken Sandwich,Food,120.0,3,360.0,GCash,1
+TXN-10036,2026-03-09,17:36:33,Taguig,John,Coke Regular,Beverage,45.0,2,90.0,Cash,2
+TXN-10037,2026-01-18,13:35:46,Manila,Mark,Chicken Sandwich,Food,120.0,4,480.0,GoTyme,3
+TXN-10038,2026-01-25,14:02:01,Manila,David,Coke Regular,Beverage,45.0,1,45.0,Security Bank,5
+TXN-10039,2026-03-09,13:40:56,Manila,Mark,Iced Tea,Beverage,50.0,3,150.0,Security Bank,3
+TXN-10040,2026-03-31,19:40:47,Manila,Sarah,Classic Burger,Food,100.0,3,300.0,Security Bank,3
+TXN-10041,2026-03-26,20:22:52,Manila,Mark,Double Cheeseburger,Food,150.0,3,450.0,GoTyme,5
+TXN-10042,2026-03-20,16:18:58,Taguig,John,Classic Burger,Food,100.0,4,400.0,Cash,5
+TXN-10043,2026-01-24,20:19:13,Taguig,Mark,Iced Tea,Beverage,50.0,2,100.0,GCash,4
+TXN-10044,2026-01-15,18:43:29,Taguig,David,Large Fries,Side,65.0,2,130.0,Cash,4
+TXN-10045,2026-02-28,12:26:55,Taguig,Maria,Large Fries,Side,65.0,3,195.0,GoTyme,3
+TXN-10046,2026-02-15,18:54:45,Taguig,Jessica,Iced Tea,Beverage,50.0,1,50.0,GCash,3
+TXN-10047,2026-04-08,22:39:27,Manila,Mark,Coke Regular,Beverage,45.0,1,45.0,GoTyme,1
+TXN-10048,2026-02-04,15:41:35,Taguig,David,Onion Rings,Side,75.0,2,150.0,Security Bank,1
+TXN-10049,2026-03-10,16:12:37,Taguig,David,Onion Rings,Side,75.0,1,75.0,Security Bank,4
+TXN-10050,2026-03-11,21:24:59,Manila,Maria,Coke Regular,Beverage,45.0,2,90.0,GoTyme,4
+TXN-10051,2026-03-04,20:08:35,Taguig,John,Large Fries,Side,65.0,3,195.0,GCash,1
+TXN-10052,2026-03-26,14:47:13,Manila,David,Large Fries,Side,65.0,2,130.0,GCash,1
+TXN-10053,2026-01-09,12:47:31,Taguig,David,Large Fries,Side,65.0,2,130.0,Cash,2
+TXN-10054,2026-02-27,17:59:57,Manila,David,Classic Burger,Food,100.0,3,300.0,Security Bank,2
+TXN-10055,2026-03-22,11:38:18,Taguig,David,Large Fries,Side,65.0,1,65.0,Cash,1
+TXN-10056,2026-01-21,15:51:09,Taguig,Sarah,Chicken Sandwich,Food,120.0,2,240.0,Cash,2
+TXN-10057,2026-02-20,14:26:22,Manila,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,5
+TXN-10058,2026-02-12,15:08:23,Manila,John,Large Fries,Side,65.0,3,195.0,GoTyme,4
+TXN-10059,2026-01-11,11:45:03,Manila,Mark,Coke Regular,Beverage,45.0,1,45.0,Cash,4
+TXN-10060,2026-02-18,11:19:00,Manila,David,Double Cheeseburger,Food,150.0,2,300.0,Security Bank,1
+TXN-10061,2026-01-31,17:03:46,Manila,Maria,Classic Burger,Food,100.0,3,300.0,GoTyme,3
+TXN-10062,2026-03-30,19:53:01,Manila,Mark,Coke Regular,Beverage,45.0,2,90.0,Cash,1
+TXN-10063,2026-01-26,11:52:55,Manila,Maria,Double Cheeseburger,Food,150.0,4,600.0,Cash,2
+TXN-10064,2026-01-28,17:57:37,Manila,Mark,Coke Regular,Beverage,45.0,3,135.0,Cash,3
+TXN-10065,2026-02-16,22:16:56,Taguig,John,Classic Burger,Food,100.0,1,100.0,Cash,2
+TXN-10066,2026-04-01,21:10:58,Taguig,David,Chicken Sandwich,Food,120.0,1,120.0,Cash,5
+TXN-10067,2026-02-23,12:40:54,Manila,David,Classic Burger,Food,100.0,1,100.0,Cash,2
+TXN-10068,2026-01-08,14:20:37,Taguig,Jessica,Classic Burger,Food,100.0,1,100.0,GoTyme,5
+TXN-10069,2026-01-24,21:10:36,Taguig,Maria,Coke Regular,Beverage,45.0,2,90.0,Security Bank,5
+TXN-10070,2026-02-10,19:04:51,Taguig,Mark,Iced Tea,Beverage,50.0,2,100.0,Cash,2
+TXN-10071,2026-02-16,20:12:46,Taguig,Mark,Onion Rings,Side,75.0,1,75.0,GCash,2
+TXN-10072,2026-02-22,11:28:19,Manila,Sarah,Large Fries,Side,65.0,1,65.0,GoTyme,5
+TXN-10073,2026-01-01,13:35:01,Taguig,Jessica,Large Fries,Side,65.0,1,65.0,GoTyme,3
+TXN-10074,2026-02-11,12:59:15,Manila,Sarah,Chicken Sandwich,Food,120.0,2,240.0,Cash,5
+TXN-10075,2026-03-21,20:39:40,Taguig,Sarah,Chicken Sandwich,Food,120.0,1,120.0,GoTyme,4
+TXN-10076,2026-03-21,13:46:51,Taguig,Sarah,Large Fries,Side,65.0,1,65.0,Cash,5
+TXN-10077,2026-02-19,19:15:50,Taguig,Maria,Onion Rings,Side,75.0,4,300.0,Security Bank,3
+TXN-10078,2026-02-26,17:57:54,Manila,Maria,Large Fries,Side,65.0,4,260.0,Security Bank,4
+TXN-10079,2026-03-06,20:31:07,Taguig,John,Iced Tea,Beverage,50.0,1,50.0,GoTyme,1
+TXN-10080,2026-04-07,17:24:09,Manila,John,Onion Rings,Side,75.0,3,225.0,GoTyme,1
+TXN-10081,2026-04-02,21:14:36,Taguig,Sarah,Chicken Sandwich,Food,120.0,1,120.0,GCash,3
+TXN-10082,2026-02-10,14:44:56,Manila,Jessica,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,5
+TXN-10083,2026-03-09,18:56:07,Taguig,Mark,Coke Regular,Beverage,45.0,3,135.0,GCash,2
+TXN-10084,2026-01-29,16:43:16,Manila,Maria,Iced Tea,Beverage,50.0,3,150.0,Security Bank,3
+TXN-10085,2026-04-07,16:47:19,Manila,Jessica,Iced Tea,Beverage,50.0,1,50.0,Security Bank,4
+TXN-10086,2026-02-12,12:42:10,Taguig,David,Chicken Sandwich,Food,120.0,4,480.0,Cash,4
+TXN-10087,2026-04-10,20:03:13,Manila,Maria,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,1
+TXN-10088,2026-03-18,20:51:12,Taguig,Maria,Classic Burger,Food,100.0,3,300.0,GCash,4
+TXN-10089,2026-03-20,16:26:53,Taguig,John,Iced Tea,Beverage,50.0,1,50.0,GoTyme,3
+TXN-10090,2026-01-07,13:49:50,Taguig,Mark,Classic Burger,Food,100.0,2,200.0,Cash,4
+TXN-10091,2026-04-10,21:05:29,Taguig,Mark,Classic Burger,Food,100.0,2,200.0,GCash,3
+TXN-10092,2026-01-17,21:19:56,Taguig,David,Coke Regular,Beverage,45.0,4,180.0,GoTyme,2
+TXN-10093,2026-03-29,10:05:07,Taguig,David,Classic Burger,Food,100.0,2,200.0,Cash,1
+TXN-10094,2026-03-28,10:48:05,Taguig,Maria,Onion Rings,Side,75.0,4,300.0,Security Bank,4
+TXN-10095,2026-01-22,11:02:55,Taguig,Sarah,Large Fries,Side,65.0,4,260.0,GCash,3
+TXN-10096,2026-03-05,15:54:35,Taguig,John,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,5
+TXN-10097,2026-01-24,13:01:59,Taguig,John,Chicken Sandwich,Food,120.0,2,240.0,Cash,1
+TXN-10098,2026-02-18,19:16:35,Taguig,Maria,Onion Rings,Side,75.0,4,300.0,Cash,2
+TXN-10099,2026-02-01,13:12:50,Manila,Jessica,Double Cheeseburger,Food,150.0,3,450.0,Security Bank,3
+TXN-10100,2026-02-14,11:17:17,Manila,Sarah,Iced Tea,Beverage,50.0,1,50.0,GoTyme,2
+TXN-10101,2026-04-08,19:33:28,Taguig,Maria,Iced Tea,Beverage,50.0,1,50.0,Security Bank,2
+TXN-10102,2026-03-20,11:52:15,Taguig,Sarah,Iced Tea,Beverage,50.0,4,200.0,Security Bank,4
+TXN-10103,2026-03-12,13:22:38,Taguig,Sarah,Onion Rings,Side,75.0,1,75.0,GoTyme,4
+TXN-10104,2026-02-23,16:17:22,Taguig,Sarah,Onion Rings,Side,75.0,2,150.0,GoTyme,3
+TXN-10105,2026-03-23,15:29:05,Taguig,Maria,Chicken Sandwich,Food,120.0,2,240.0,GoTyme,5
+TXN-10106,2026-03-28,17:39:28,Taguig,John,Large Fries,Side,65.0,1,65.0,GCash,3
+TXN-10107,2026-02-12,11:59:07,Taguig,John,Classic Burger,Food,100.0,2,200.0,GoTyme,5
+TXN-10108,2026-04-11,12:06:22,Taguig,Sarah,Iced Tea,Beverage,50.0,1,50.0,Cash,2
+TXN-10109,2026-03-30,22:22:43,Manila,Jessica,Coke Regular,Beverage,45.0,1,45.0,Security Bank,1
+TXN-10110,2026-03-02,22:46:03,Taguig,Mark,Large Fries,Side,65.0,1,65.0,GCash,3
+TXN-10111,2026-01-21,14:32:32,Manila,Maria,Coke Regular,Beverage,45.0,4,180.0,GoTyme,3
+TXN-10112,2026-01-17,13:26:38,Taguig,Mark,Chicken Sandwich,Food,120.0,1,120.0,GCash,5
+TXN-10113,2026-01-27,10:20:54,Taguig,Jessica,Chicken Sandwich,Food,120.0,4,480.0,GoTyme,2
+TXN-10114,2026-03-22,20:40:02,Manila,Maria,Chicken Sandwich,Food,120.0,1,120.0,GCash,2
+TXN-10115,2026-03-02,12:07:02,Taguig,Sarah,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,5
+TXN-10116,2026-03-08,21:22:14,Manila,John,Coke Regular,Beverage,45.0,1,45.0,Security Bank,2
+TXN-10117,2026-02-19,21:22:41,Taguig,Mark,Large Fries,Side,65.0,2,130.0,Cash,4
+TXN-10118,2026-03-22,21:57:22,Taguig,David,Large Fries,Side,65.0,4,260.0,Cash,1
+TXN-10119,2026-02-27,15:57:13,Manila,David,Onion Rings,Side,75.0,4,300.0,GoTyme,3
+TXN-10120,2026-03-20,13:39:06,Taguig,Jessica,Onion Rings,Side,75.0,1,75.0,Security Bank,1
+TXN-10121,2026-01-28,16:27:48,Manila,Sarah,Iced Tea,Beverage,50.0,1,50.0,GCash,3
+TXN-10122,2026-02-07,18:26:45,Taguig,Mark,Onion Rings,Side,75.0,2,150.0,GCash,4
+TXN-10123,2026-01-10,22:31:38,Manila,Sarah,Chicken Sandwich,Food,120.0,2,240.0,GCash,2
+TXN-10124,2026-03-18,17:43:59,Manila,Mark,Large Fries,Side,65.0,2,130.0,Cash,5
+TXN-10125,2026-03-02,22:14:18,Taguig,Jessica,Coke Regular,Beverage,45.0,4,180.0,GCash,4
+TXN-10126,2026-01-17,14:55:48,Taguig,Jessica,Chicken Sandwich,Food,120.0,4,480.0,Cash,1
+TXN-10127,2026-03-20,13:57:41,Manila,David,Double Cheeseburger,Food,150.0,4,600.0,Cash,5
+TXN-10128,2026-01-04,20:21:59,Taguig,Sarah,Onion Rings,Side,75.0,1,75.0,GoTyme,2
+TXN-10129,2026-02-08,18:22:51,Taguig,Maria,Chicken Sandwich,Food,120.0,4,480.0,GCash,4
+TXN-10130,2026-01-21,18:02:09,Taguig,David,Chicken Sandwich,Food,120.0,3,360.0,GCash,5
+TXN-10131,2026-03-27,10:24:29,Manila,Sarah,Double Cheeseburger,Food,150.0,3,450.0,Security Bank,4
+TXN-10132,2026-02-23,21:14:24,Manila,David,Classic Burger,Food,100.0,2,200.0,GoTyme,4
+TXN-10133,2026-03-27,18:32:00,Manila,Maria,Large Fries,Side,65.0,4,260.0,Security Bank,2
+TXN-10134,2026-01-30,11:19:22,Manila,John,Coke Regular,Beverage,45.0,3,135.0,GoTyme,3
+TXN-10135,2026-01-01,11:11:04,Manila,John,Iced Tea,Beverage,50.0,2,100.0,GCash,5
+TXN-10136,2026-01-29,11:50:31,Manila,John,Classic Burger,Food,100.0,4,400.0,Cash,2
+TXN-10137,2026-02-28,19:21:53,Manila,John,Onion Rings,Side,75.0,1,75.0,Cash,4
+TXN-10138,2026-04-10,14:56:06,Manila,Mark,Chicken Sandwich,Food,120.0,3,360.0,Cash,2
+TXN-10139,2026-04-05,16:09:38,Manila,John,Double Cheeseburger,Food,150.0,1,150.0,Cash,3
+TXN-10140,2026-02-08,21:32:56,Taguig,Maria,Double Cheeseburger,Food,150.0,4,600.0,Cash,5
+TXN-10141,2026-01-08,19:03:09,Manila,Jessica,Large Fries,Side,65.0,3,195.0,Security Bank,3
+TXN-10142,2026-01-05,20:32:47,Taguig,Jessica,Classic Burger,Food,100.0,4,400.0,GoTyme,1
+TXN-10143,2026-02-19,19:24:24,Taguig,Mark,Iced Tea,Beverage,50.0,1,50.0,GCash,5
+TXN-10144,2026-02-03,12:50:07,Taguig,John,Large Fries,Side,65.0,3,195.0,Security Bank,3
+TXN-10145,2026-02-12,18:09:02,Manila,John,Chicken Sandwich,Food,120.0,1,120.0,GoTyme,4
+TXN-10146,2026-02-16,13:34:16,Manila,John,Large Fries,Side,65.0,4,260.0,Cash,5
+TXN-10147,2026-01-24,10:56:23,Manila,David,Coke Regular,Beverage,45.0,4,180.0,GoTyme,5
+TXN-10148,2026-01-16,18:55:15,Manila,Sarah,Double Cheeseburger,Food,150.0,1,150.0,GoTyme,2
+TXN-10149,2026-02-08,19:48:35,Taguig,David,Double Cheeseburger,Food,150.0,3,450.0,Cash,4
+TXN-10150,2026-01-14,17:17:52,Manila,Sarah,Onion Rings,Side,75.0,1,75.0,Cash,1
+TXN-10151,2026-02-14,11:30:10,Manila,John,Onion Rings,Side,75.0,4,300.0,Cash,3
+TXN-10152,2026-01-13,15:04:19,Manila,John,Iced Tea,Beverage,50.0,1,50.0,GCash,2
+TXN-10153,2026-04-03,10:16:35,Manila,David,Chicken Sandwich,Food,120.0,4,480.0,Cash,3
+TXN-10154,2026-03-31,20:28:05,Manila,David,Coke Regular,Beverage,45.0,1,45.0,GCash,1
+TXN-10155,2026-02-26,13:52:31,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,Cash,1
+TXN-10156,2026-02-07,19:16:22,Manila,Jessica,Large Fries,Side,65.0,3,195.0,GCash,5
+TXN-10157,2026-02-24,10:17:25,Taguig,Sarah,Iced Tea,Beverage,50.0,1,50.0,GoTyme,1
+TXN-10158,2026-02-04,21:53:47,Manila,David,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,3
+TXN-10159,2026-04-10,15:06:08,Taguig,Maria,Onion Rings,Side,75.0,3,225.0,GoTyme,4
+TXN-10160,2026-01-16,16:28:59,Manila,David,Large Fries,Side,65.0,4,260.0,GoTyme,4
+TXN-10161,2026-01-09,21:40:11,Manila,Maria,Onion Rings,Side,75.0,3,225.0,Cash,5
+TXN-10162,2026-03-30,22:50:20,Taguig,Mark,Large Fries,Side,65.0,4,260.0,GCash,3
+TXN-10163,2026-01-14,17:55:07,Taguig,David,Classic Burger,Food,100.0,1,100.0,Security Bank,3
+TXN-10164,2026-01-06,16:58:04,Taguig,Mark,Chicken Sandwich,Food,120.0,1,120.0,Cash,1
+TXN-10165,2026-01-02,11:39:27,Manila,Jessica,Large Fries,Side,65.0,4,260.0,Cash,3
+TXN-10166,2026-02-12,19:58:43,Taguig,Sarah,Coke Regular,Beverage,45.0,1,45.0,Cash,2
+TXN-10167,2026-03-26,22:42:55,Manila,Maria,Iced Tea,Beverage,50.0,4,200.0,GoTyme,1
+TXN-10168,2026-02-10,21:27:15,Manila,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GCash,2
+TXN-10169,2026-03-19,14:59:55,Taguig,Mark,Coke Regular,Beverage,45.0,3,135.0,GCash,5
+TXN-10170,2026-01-13,19:08:18,Taguig,Maria,Coke Regular,Beverage,45.0,2,90.0,Security Bank,4
+TXN-10171,2026-02-15,21:57:47,Manila,Sarah,Iced Tea,Beverage,50.0,4,200.0,GCash,5
+TXN-10172,2026-02-16,14:55:53,Manila,David,Double Cheeseburger,Food,150.0,3,450.0,GCash,4
+TXN-10173,2026-01-06,22:55:54,Taguig,John,Coke Regular,Beverage,45.0,4,180.0,Cash,5
+TXN-10174,2026-03-16,22:00:13,Taguig,Mark,Large Fries,Side,65.0,3,195.0,Cash,3
+TXN-10175,2026-01-09,12:21:29,Taguig,Sarah,Large Fries,Side,65.0,3,195.0,GoTyme,2
+TXN-10176,2026-03-15,15:59:02,Manila,Mark,Large Fries,Side,65.0,3,195.0,Cash,4
+TXN-10177,2026-01-22,11:42:13,Manila,Mark,Double Cheeseburger,Food,150.0,3,450.0,Cash,1
+TXN-10178,2026-04-09,18:04:48,Manila,Maria,Coke Regular,Beverage,45.0,4,180.0,Cash,2
+TXN-10179,2026-04-06,21:00:12,Manila,Maria,Double Cheeseburger,Food,150.0,3,450.0,Cash,1
+TXN-10180,2026-01-24,11:28:05,Manila,John,Large Fries,Side,65.0,3,195.0,GoTyme,2
+TXN-10181,2026-03-20,10:29:12,Manila,David,Iced Tea,Beverage,50.0,2,100.0,Cash,2
+TXN-10182,2026-04-10,17:29:48,Taguig,Mark,Coke Regular,Beverage,45.0,1,45.0,Security Bank,5
+TXN-10183,2026-03-13,13:41:10,Manila,Sarah,Coke Regular,Beverage,45.0,1,45.0,Security Bank,4
+TXN-10184,2026-04-11,13:34:51,Manila,Jessica,Onion Rings,Side,75.0,2,150.0,Security Bank,4
+TXN-10185,2026-01-12,10:27:09,Manila,Mark,Onion Rings,Side,75.0,2,150.0,Security Bank,2
+TXN-10186,2026-01-03,22:51:06,Taguig,Mark,Classic Burger,Food,100.0,4,400.0,Cash,3
+TXN-10187,2026-01-06,20:34:55,Manila,John,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,3
+TXN-10188,2026-01-17,13:23:23,Manila,David,Onion Rings,Side,75.0,4,300.0,Cash,1
+TXN-10189,2026-02-08,12:06:00,Taguig,Jessica,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,1
+TXN-10190,2026-02-12,11:20:52,Manila,Maria,Onion Rings,Side,75.0,2,150.0,Security Bank,5
+TXN-10191,2026-04-04,10:29:09,Manila,Maria,Classic Burger,Food,100.0,3,300.0,GCash,2
+TXN-10192,2026-03-18,22:15:13,Manila,Sarah,Coke Regular,Beverage,45.0,4,180.0,Security Bank,1
+TXN-10193,2026-04-07,17:59:10,Manila,Jessica,Classic Burger,Food,100.0,4,400.0,Security Bank,1
+TXN-10194,2026-03-04,15:24:27,Manila,Maria,Coke Regular,Beverage,45.0,4,180.0,Cash,2
+TXN-10195,2026-03-26,16:14:36,Taguig,Sarah,Iced Tea,Beverage,50.0,1,50.0,Security Bank,5
+TXN-10196,2026-01-10,15:17:30,Taguig,David,Iced Tea,Beverage,50.0,3,150.0,GCash,1
+TXN-10197,2026-03-19,21:15:14,Taguig,Sarah,Coke Regular,Beverage,45.0,4,180.0,Cash,5
+TXN-10198,2026-04-07,22:58:55,Manila,Maria,Chicken Sandwich,Food,120.0,4,480.0,Cash,4
+TXN-10199,2026-03-07,15:24:27,Manila,John,Onion Rings,Side,75.0,4,300.0,GoTyme,5
+TXN-10200,2026-02-03,11:39:01,Manila,John,Double Cheeseburger,Food,150.0,1,150.0,GoTyme,3
+TXN-10201,2026-04-11,15:31:13,Taguig,John,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,3
+TXN-10202,2026-03-31,12:14:16,Manila,Maria,Large Fries,Side,65.0,2,130.0,GoTyme,5
+TXN-10203,2026-02-04,17:51:06,Manila,John,Coke Regular,Beverage,45.0,3,135.0,GoTyme,3
+TXN-10204,2026-01-11,18:09:40,Taguig,Jessica,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,4
+TXN-10205,2026-03-03,16:58:53,Manila,David,Chicken Sandwich,Food,120.0,3,360.0,Cash,2
+TXN-10206,2026-03-31,21:25:47,Taguig,Sarah,Coke Regular,Beverage,45.0,1,45.0,Cash,3
+TXN-10207,2026-03-18,19:38:41,Taguig,Sarah,Chicken Sandwich,Food,120.0,4,480.0,Cash,3
+TXN-10208,2026-01-11,15:38:25,Taguig,Maria,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,5
+TXN-10209,2026-02-05,22:49:42,Manila,John,Double Cheeseburger,Food,150.0,4,600.0,Cash,4
+TXN-10210,2026-04-03,15:53:18,Manila,John,Large Fries,Side,65.0,2,130.0,GoTyme,2
+TXN-10211,2026-03-16,20:44:52,Manila,Mark,Double Cheeseburger,Food,150.0,1,150.0,Cash,5
+TXN-10212,2026-01-03,10:27:42,Manila,David,Coke Regular,Beverage,45.0,1,45.0,Cash,5
+TXN-10213,2026-01-05,15:42:42,Manila,Jessica,Iced Tea,Beverage,50.0,1,50.0,GCash,4
+TXN-10214,2026-03-09,10:18:45,Manila,Sarah,Coke Regular,Beverage,45.0,2,90.0,Security Bank,2
+TXN-10215,2026-01-18,12:51:27,Manila,Mark,Coke Regular,Beverage,45.0,3,135.0,GoTyme,4
+TXN-10216,2026-03-10,21:23:49,Taguig,Mark,Large Fries,Side,65.0,2,130.0,GCash,2
+TXN-10217,2026-04-06,21:41:49,Manila,Maria,Large Fries,Side,65.0,3,195.0,Cash,4
+TXN-10218,2026-02-21,18:55:28,Taguig,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,5
+TXN-10219,2026-01-13,20:53:22,Manila,Maria,Classic Burger,Food,100.0,2,200.0,Cash,5
+TXN-10220,2026-02-28,20:13:30,Manila,Jessica,Classic Burger,Food,100.0,1,100.0,Security Bank,1
+TXN-10221,2026-02-19,17:32:48,Manila,Mark,Large Fries,Side,65.0,4,260.0,GCash,3
+TXN-10222,2026-01-15,22:14:37,Taguig,Mark,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,4
+TXN-10223,2026-01-17,12:24:42,Taguig,David,Classic Burger,Food,100.0,3,300.0,GCash,1
+TXN-10224,2026-03-02,19:11:40,Taguig,Jessica,Double Cheeseburger,Food,150.0,4,600.0,Cash,3
+TXN-10225,2026-01-31,15:26:39,Taguig,Mark,Double Cheeseburger,Food,150.0,2,300.0,Security Bank,4
+TXN-10226,2026-01-01,12:22:46,Manila,Jessica,Double Cheeseburger,Food,150.0,2,300.0,Security Bank,2
+TXN-10227,2026-01-27,19:44:52,Taguig,Sarah,Onion Rings,Side,75.0,1,75.0,Cash,3
+TXN-10228,2026-01-10,13:04:38,Manila,John,Coke Regular,Beverage,45.0,1,45.0,Security Bank,5
+TXN-10229,2026-03-08,16:32:59,Manila,Mark,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10230,2026-01-27,12:29:05,Taguig,David,Onion Rings,Side,75.0,3,225.0,GCash,3
+TXN-10231,2026-01-13,20:46:24,Taguig,Sarah,Large Fries,Side,65.0,4,260.0,GCash,3
+TXN-10232,2026-01-01,21:57:29,Taguig,Jessica,Classic Burger,Food,100.0,4,400.0,GCash,5
+TXN-10233,2026-01-30,21:16:03,Taguig,Maria,Coke Regular,Beverage,45.0,4,180.0,GoTyme,4
+TXN-10234,2026-03-25,21:01:28,Taguig,Sarah,Iced Tea,Beverage,50.0,4,200.0,GCash,2
+TXN-10235,2026-01-24,11:53:50,Taguig,Mark,Classic Burger,Food,100.0,2,200.0,Cash,5
+TXN-10236,2026-01-22,11:36:21,Taguig,Jessica,Coke Regular,Beverage,45.0,3,135.0,Security Bank,2
+TXN-10237,2026-01-04,17:46:52,Taguig,John,Iced Tea,Beverage,50.0,2,100.0,GoTyme,4
+TXN-10238,2026-04-07,16:53:25,Manila,Sarah,Classic Burger,Food,100.0,3,300.0,GCash,3
+TXN-10239,2026-01-16,21:56:48,Taguig,Mark,Coke Regular,Beverage,45.0,1,45.0,Cash,2
+TXN-10240,2026-04-09,11:16:34,Taguig,David,Classic Burger,Food,100.0,4,400.0,Security Bank,1
+TXN-10241,2026-02-23,21:02:57,Manila,Maria,Classic Burger,Food,100.0,2,200.0,Security Bank,1
+TXN-10242,2026-01-06,15:13:08,Taguig,Jessica,Iced Tea,Beverage,50.0,3,150.0,GoTyme,5
+TXN-10243,2026-03-08,14:10:55,Manila,Sarah,Classic Burger,Food,100.0,1,100.0,GoTyme,4
+TXN-10244,2026-03-15,11:34:53,Manila,Sarah,Classic Burger,Food,100.0,1,100.0,GoTyme,5
+TXN-10245,2026-01-22,19:09:04,Taguig,John,Iced Tea,Beverage,50.0,4,200.0,Cash,5
+TXN-10246,2026-02-23,16:49:40,Manila,John,Large Fries,Side,65.0,3,195.0,Cash,5
+TXN-10247,2026-03-23,16:06:49,Manila,David,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,1
+TXN-10248,2026-03-14,14:27:34,Manila,Maria,Chicken Sandwich,Food,120.0,4,480.0,GCash,1
+TXN-10249,2026-04-01,15:32:30,Manila,David,Onion Rings,Side,75.0,2,150.0,Security Bank,5
+TXN-10250,2026-02-13,16:30:34,Taguig,Mark,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,1
+TXN-10251,2026-02-02,21:37:25,Manila,Mark,Chicken Sandwich,Food,120.0,2,240.0,Cash,4
+TXN-10252,2026-02-28,14:20:22,Taguig,David,Coke Regular,Beverage,45.0,2,90.0,Security Bank,5
+TXN-10253,2026-04-03,16:04:38,Manila,Maria,Double Cheeseburger,Food,150.0,4,600.0,GCash,1
+TXN-10254,2026-01-09,19:27:38,Manila,David,Coke Regular,Beverage,45.0,2,90.0,Security Bank,2
+TXN-10255,2026-02-15,15:19:02,Manila,Maria,Double Cheeseburger,Food,150.0,4,600.0,Cash,5
+TXN-10256,2026-04-06,11:00:30,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Cash,5
+TXN-10257,2026-03-14,17:27:23,Taguig,Jessica,Iced Tea,Beverage,50.0,4,200.0,GCash,4
+TXN-10258,2026-01-28,11:21:03,Taguig,Maria,Double Cheeseburger,Food,150.0,4,600.0,GCash,3
+TXN-10259,2026-01-31,10:26:00,Manila,John,Classic Burger,Food,100.0,3,300.0,Security Bank,3
+TXN-10260,2026-03-17,22:45:18,Manila,Maria,Large Fries,Side,65.0,2,130.0,Security Bank,4
+TXN-10261,2026-01-14,14:11:25,Taguig,Maria,Classic Burger,Food,100.0,1,100.0,Cash,4
+TXN-10262,2026-01-17,20:38:52,Manila,Maria,Large Fries,Side,65.0,4,260.0,GCash,4
+TXN-10263,2026-02-26,11:59:40,Manila,Mark,Coke Regular,Beverage,45.0,1,45.0,GCash,3
+TXN-10264,2026-02-19,19:25:29,Manila,John,Large Fries,Side,65.0,3,195.0,GCash,4
+TXN-10265,2026-03-10,17:21:49,Taguig,John,Coke Regular,Beverage,45.0,2,90.0,Security Bank,1
+TXN-10266,2026-03-10,18:05:33,Taguig,David,Iced Tea,Beverage,50.0,4,200.0,GCash,5
+TXN-10267,2026-02-16,17:13:42,Taguig,Jessica,Chicken Sandwich,Food,120.0,2,240.0,Cash,5
+TXN-10268,2026-03-16,16:14:27,Manila,Maria,Iced Tea,Beverage,50.0,3,150.0,Cash,2
+TXN-10269,2026-01-16,20:58:39,Manila,Sarah,Iced Tea,Beverage,50.0,3,150.0,Security Bank,2
+TXN-10270,2026-02-06,17:15:02,Taguig,Jessica,Chicken Sandwich,Food,120.0,1,120.0,GoTyme,5
+TXN-10271,2026-02-06,16:40:43,Taguig,Jessica,Large Fries,Side,65.0,4,260.0,Security Bank,1
+TXN-10272,2026-02-16,14:01:40,Taguig,John,Large Fries,Side,65.0,1,65.0,GoTyme,3
+TXN-10273,2026-02-22,10:11:23,Taguig,Jessica,Coke Regular,Beverage,45.0,3,135.0,GCash,3
+TXN-10274,2026-03-05,11:37:06,Manila,Maria,Classic Burger,Food,100.0,2,200.0,Security Bank,1
+TXN-10275,2026-01-03,10:22:56,Taguig,Maria,Coke Regular,Beverage,45.0,1,45.0,Cash,3
+TXN-10276,2026-02-24,12:54:42,Manila,Mark,Classic Burger,Food,100.0,1,100.0,GCash,4
+TXN-10277,2026-03-03,20:21:12,Taguig,Maria,Iced Tea,Beverage,50.0,2,100.0,Cash,5
+TXN-10278,2026-01-14,16:59:52,Manila,Maria,Chicken Sandwich,Food,120.0,1,120.0,GCash,5
+TXN-10279,2026-02-05,11:34:14,Taguig,John,Iced Tea,Beverage,50.0,2,100.0,Security Bank,1
+TXN-10280,2026-02-12,13:17:56,Taguig,Maria,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10281,2026-01-23,16:35:07,Taguig,Mark,Large Fries,Side,65.0,2,130.0,GCash,2
+TXN-10282,2026-04-06,19:02:29,Taguig,Sarah,Classic Burger,Food,100.0,4,400.0,GoTyme,2
+TXN-10283,2026-02-09,15:27:39,Manila,John,Coke Regular,Beverage,45.0,2,90.0,GCash,3
+TXN-10284,2026-03-21,13:34:06,Taguig,Sarah,Chicken Sandwich,Food,120.0,3,360.0,Cash,2
+TXN-10285,2026-01-23,11:11:16,Manila,John,Classic Burger,Food,100.0,3,300.0,Cash,1
+TXN-10286,2026-01-18,17:00:06,Manila,David,Coke Regular,Beverage,45.0,4,180.0,GCash,1
+TXN-10287,2026-01-24,16:21:31,Manila,Jessica,Large Fries,Side,65.0,4,260.0,GoTyme,3
+TXN-10288,2026-03-23,10:21:10,Manila,David,Iced Tea,Beverage,50.0,3,150.0,Security Bank,2
+TXN-10289,2026-03-11,22:29:16,Taguig,Maria,Large Fries,Side,65.0,4,260.0,Security Bank,1
+TXN-10290,2026-01-13,15:46:35,Manila,Sarah,Onion Rings,Side,75.0,2,150.0,Cash,1
+TXN-10291,2026-01-06,19:30:39,Manila,Maria,Double Cheeseburger,Food,150.0,2,300.0,Security Bank,4
+TXN-10292,2026-04-10,17:48:55,Manila,Jessica,Onion Rings,Side,75.0,3,225.0,Cash,4
+TXN-10293,2026-01-13,17:36:31,Taguig,John,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,1
+TXN-10294,2026-04-06,10:53:47,Taguig,Jessica,Classic Burger,Food,100.0,2,200.0,GCash,3
+TXN-10295,2026-02-24,12:16:51,Taguig,Mark,Chicken Sandwich,Food,120.0,4,480.0,Cash,5
+TXN-10296,2026-03-26,21:17:07,Taguig,Jessica,Iced Tea,Beverage,50.0,1,50.0,Cash,5
+TXN-10297,2026-01-05,15:52:55,Manila,Mark,Coke Regular,Beverage,45.0,1,45.0,GCash,1
+TXN-10298,2026-03-18,17:52:38,Manila,Jessica,Large Fries,Side,65.0,2,130.0,Cash,1
+TXN-10299,2026-02-14,17:28:43,Taguig,Mark,Onion Rings,Side,75.0,2,150.0,Security Bank,1
+TXN-10300,2026-02-08,14:34:40,Manila,Sarah,Onion Rings,Side,75.0,1,75.0,Security Bank,3
+TXN-10301,2026-04-11,15:47:12,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Cash,4
+TXN-10302,2026-01-03,10:10:25,Manila,Maria,Onion Rings,Side,75.0,3,225.0,Security Bank,1
+TXN-10303,2026-01-22,13:28:03,Taguig,David,Iced Tea,Beverage,50.0,4,200.0,GoTyme,1
+TXN-10304,2026-03-28,11:22:21,Taguig,Maria,Chicken Sandwich,Food,120.0,3,360.0,Cash,2
+TXN-10305,2026-03-12,16:31:28,Manila,John,Large Fries,Side,65.0,2,130.0,GCash,3
+TXN-10306,2026-03-14,10:48:37,Taguig,Jessica,Classic Burger,Food,100.0,3,300.0,GoTyme,1
+TXN-10307,2026-01-30,22:25:21,Taguig,David,Coke Regular,Beverage,45.0,3,135.0,Cash,2
+TXN-10308,2026-04-04,15:10:38,Taguig,John,Classic Burger,Food,100.0,3,300.0,GCash,5
+TXN-10309,2026-03-01,19:44:21,Taguig,John,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,1
+TXN-10310,2026-03-08,15:15:56,Taguig,Mark,Coke Regular,Beverage,45.0,4,180.0,GCash,1
+TXN-10311,2026-03-02,13:29:22,Manila,Maria,Onion Rings,Side,75.0,4,300.0,GoTyme,2
+TXN-10312,2026-01-17,20:09:46,Taguig,Sarah,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,3
+TXN-10313,2026-01-21,17:16:31,Manila,Sarah,Chicken Sandwich,Food,120.0,2,240.0,Cash,1
+TXN-10314,2026-03-30,16:13:57,Manila,David,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,5
+TXN-10315,2026-01-16,18:02:26,Taguig,Sarah,Large Fries,Side,65.0,1,65.0,Cash,1
+TXN-10316,2026-03-25,13:11:58,Manila,Jessica,Classic Burger,Food,100.0,1,100.0,Cash,5
+TXN-10317,2026-02-09,19:09:38,Manila,Sarah,Chicken Sandwich,Food,120.0,1,120.0,GCash,4
+TXN-10318,2026-03-17,19:59:29,Manila,David,Chicken Sandwich,Food,120.0,4,480.0,GCash,4
+TXN-10319,2026-04-09,14:04:30,Taguig,Sarah,Onion Rings,Side,75.0,3,225.0,GCash,5
+TXN-10320,2026-02-10,14:21:09,Taguig,Jessica,Onion Rings,Side,75.0,3,225.0,GoTyme,3
+TXN-10321,2026-03-14,13:23:41,Manila,Mark,Coke Regular,Beverage,45.0,2,90.0,GoTyme,1
+TXN-10322,2026-03-25,12:03:50,Taguig,David,Iced Tea,Beverage,50.0,3,150.0,GCash,1
+TXN-10323,2026-01-05,14:51:26,Taguig,Mark,Iced Tea,Beverage,50.0,3,150.0,GoTyme,4
+TXN-10324,2026-02-01,17:28:32,Taguig,Mark,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,5
+TXN-10325,2026-01-24,15:11:13,Taguig,Mark,Iced Tea,Beverage,50.0,2,100.0,Security Bank,1
+TXN-10326,2026-03-30,11:08:04,Manila,John,Large Fries,Side,65.0,3,195.0,GoTyme,1
+TXN-10327,2026-01-19,19:21:37,Manila,Maria,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10328,2026-02-27,16:34:59,Taguig,John,Coke Regular,Beverage,45.0,3,135.0,Security Bank,2
+TXN-10329,2026-03-07,12:46:06,Taguig,Maria,Onion Rings,Side,75.0,1,75.0,Cash,4
+TXN-10330,2026-04-01,20:57:14,Manila,Mark,Iced Tea,Beverage,50.0,4,200.0,Security Bank,4
+TXN-10331,2026-04-07,13:56:26,Manila,David,Classic Burger,Food,100.0,1,100.0,Security Bank,2
+TXN-10332,2026-03-26,22:57:24,Taguig,Maria,Onion Rings,Side,75.0,3,225.0,GoTyme,1
+TXN-10333,2026-01-11,11:30:15,Manila,Jessica,Large Fries,Side,65.0,4,260.0,Security Bank,3
+TXN-10334,2026-04-10,17:43:20,Taguig,Jessica,Onion Rings,Side,75.0,2,150.0,GoTyme,3
+TXN-10335,2026-02-19,15:15:03,Taguig,Sarah,Large Fries,Side,65.0,2,130.0,GoTyme,4
+TXN-10336,2026-01-20,10:07:04,Manila,Maria,Large Fries,Side,65.0,4,260.0,GCash,3
+TXN-10337,2026-01-19,18:42:32,Manila,David,Large Fries,Side,65.0,4,260.0,Security Bank,2
+TXN-10338,2026-02-04,10:42:24,Taguig,John,Coke Regular,Beverage,45.0,1,45.0,Cash,1
+TXN-10339,2026-03-13,18:04:52,Taguig,Mark,Large Fries,Side,65.0,4,260.0,GCash,2
+TXN-10340,2026-03-24,15:04:50,Manila,Sarah,Large Fries,Side,65.0,1,65.0,GoTyme,5
+TXN-10341,2026-02-20,19:06:15,Taguig,Jessica,Classic Burger,Food,100.0,3,300.0,GoTyme,4
+TXN-10342,2026-03-30,12:56:02,Manila,John,Double Cheeseburger,Food,150.0,1,150.0,Cash,3
+TXN-10343,2026-02-28,10:12:48,Taguig,John,Chicken Sandwich,Food,120.0,4,480.0,GoTyme,5
+TXN-10344,2026-02-16,22:27:14,Manila,Mark,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,3
+TXN-10345,2026-03-29,22:17:00,Manila,Maria,Large Fries,Side,65.0,3,195.0,GCash,1
+TXN-10346,2026-01-02,17:10:24,Manila,Jessica,Classic Burger,Food,100.0,4,400.0,GoTyme,1
+TXN-10347,2026-02-25,14:54:45,Taguig,David,Onion Rings,Side,75.0,4,300.0,GoTyme,1
+TXN-10348,2026-01-16,21:56:19,Taguig,John,Classic Burger,Food,100.0,2,200.0,Cash,3
+TXN-10349,2026-03-27,21:29:55,Manila,Mark,Large Fries,Side,65.0,2,130.0,Security Bank,5
+TXN-10350,2026-01-12,20:41:58,Taguig,David,Classic Burger,Food,100.0,3,300.0,GoTyme,1
+TXN-10351,2026-03-31,16:56:53,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Cash,5
+TXN-10352,2026-04-10,13:51:50,Manila,Jessica,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10353,2026-02-14,22:30:34,Taguig,Maria,Large Fries,Side,65.0,1,65.0,Cash,5
+TXN-10354,2026-01-21,15:21:18,Taguig,John,Coke Regular,Beverage,45.0,4,180.0,Cash,3
+TXN-10355,2026-03-20,17:02:54,Manila,David,Iced Tea,Beverage,50.0,2,100.0,Security Bank,3
+TXN-10356,2026-01-05,21:51:01,Taguig,David,Classic Burger,Food,100.0,3,300.0,GoTyme,4
+TXN-10357,2026-01-18,18:13:57,Taguig,David,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,3
+TXN-10358,2026-01-14,10:20:11,Manila,John,Chicken Sandwich,Food,120.0,3,360.0,Cash,3
+TXN-10359,2026-03-04,18:40:19,Manila,John,Classic Burger,Food,100.0,2,200.0,GCash,2
+TXN-10360,2026-03-29,15:51:56,Taguig,Maria,Coke Regular,Beverage,45.0,1,45.0,GoTyme,1
+TXN-10361,2026-02-28,11:09:15,Manila,Sarah,Onion Rings,Side,75.0,4,300.0,GCash,4
+TXN-10362,2026-04-04,19:25:12,Manila,Maria,Large Fries,Side,65.0,1,65.0,GoTyme,4
+TXN-10363,2026-02-20,16:11:28,Taguig,Jessica,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,4
+TXN-10364,2026-02-27,15:03:04,Manila,Mark,Onion Rings,Side,75.0,4,300.0,Security Bank,2
+TXN-10365,2026-02-27,19:31:08,Manila,David,Classic Burger,Food,100.0,4,400.0,Security Bank,3
+TXN-10366,2026-01-26,22:23:09,Taguig,Sarah,Onion Rings,Side,75.0,2,150.0,Security Bank,1
+TXN-10367,2026-03-13,16:27:10,Taguig,Mark,Iced Tea,Beverage,50.0,2,100.0,Security Bank,5
+TXN-10368,2026-04-08,10:30:19,Manila,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GCash,3
+TXN-10369,2026-03-24,21:47:57,Manila,Maria,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,2
+TXN-10370,2026-03-08,11:24:28,Taguig,John,Classic Burger,Food,100.0,2,200.0,Cash,3
+TXN-10371,2026-03-31,22:25:29,Taguig,David,Large Fries,Side,65.0,4,260.0,Cash,3
+TXN-10372,2026-02-01,15:42:19,Taguig,Maria,Coke Regular,Beverage,45.0,1,45.0,GCash,2
+TXN-10373,2026-02-10,15:16:34,Taguig,Mark,Iced Tea,Beverage,50.0,2,100.0,GoTyme,4
+TXN-10374,2026-03-31,17:04:36,Manila,Mark,Classic Burger,Food,100.0,2,200.0,Cash,4
+TXN-10375,2026-02-05,17:00:56,Taguig,Mark,Large Fries,Side,65.0,1,65.0,GoTyme,1
+TXN-10376,2026-01-13,17:24:51,Taguig,Mark,Coke Regular,Beverage,45.0,2,90.0,GCash,1
+TXN-10377,2026-02-24,17:53:34,Manila,Mark,Coke Regular,Beverage,45.0,1,45.0,GoTyme,4
+TXN-10378,2026-01-18,11:47:25,Taguig,Sarah,Classic Burger,Food,100.0,1,100.0,GoTyme,5
+TXN-10379,2026-02-08,15:52:34,Manila,Maria,Iced Tea,Beverage,50.0,4,200.0,GoTyme,3
+TXN-10380,2026-01-06,16:06:48,Taguig,David,Onion Rings,Side,75.0,3,225.0,GoTyme,5
+TXN-10381,2026-02-20,22:08:54,Taguig,John,Onion Rings,Side,75.0,4,300.0,GCash,3
+TXN-10382,2026-03-29,17:42:51,Taguig,John,Coke Regular,Beverage,45.0,3,135.0,Cash,4
+TXN-10383,2026-01-25,17:40:49,Manila,Maria,Onion Rings,Side,75.0,3,225.0,Security Bank,1
+TXN-10384,2026-02-21,11:22:58,Manila,Maria,Double Cheeseburger,Food,150.0,3,450.0,GoTyme,1
+TXN-10385,2026-02-08,11:10:56,Taguig,John,Coke Regular,Beverage,45.0,2,90.0,Cash,5
+TXN-10386,2026-02-28,22:33:37,Manila,John,Coke Regular,Beverage,45.0,4,180.0,Cash,1
+TXN-10387,2026-01-07,13:36:07,Manila,Sarah,Large Fries,Side,65.0,3,195.0,GCash,4
+TXN-10388,2026-03-10,22:45:06,Manila,Jessica,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10389,2026-02-02,12:32:44,Manila,David,Iced Tea,Beverage,50.0,2,100.0,GCash,3
+TXN-10390,2026-03-21,20:16:42,Manila,Mark,Coke Regular,Beverage,45.0,4,180.0,GoTyme,1
+TXN-10391,2026-02-04,11:18:50,Manila,Jessica,Iced Tea,Beverage,50.0,3,150.0,GoTyme,2
+TXN-10392,2026-01-16,20:35:16,Taguig,Maria,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,1
+TXN-10393,2026-03-02,12:34:48,Taguig,John,Large Fries,Side,65.0,4,260.0,Security Bank,3
+TXN-10394,2026-04-01,22:59:37,Manila,Jessica,Classic Burger,Food,100.0,4,400.0,Security Bank,5
+TXN-10395,2026-04-01,20:52:30,Taguig,David,Iced Tea,Beverage,50.0,2,100.0,Cash,3
+TXN-10396,2026-03-14,18:00:14,Taguig,Maria,Coke Regular,Beverage,45.0,4,180.0,GoTyme,2
+TXN-10397,2026-01-04,10:26:18,Taguig,Mark,Double Cheeseburger,Food,150.0,2,300.0,GCash,4
+TXN-10398,2026-03-30,16:43:44,Taguig,Mark,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,1
+TXN-10399,2026-03-26,20:17:39,Manila,David,Double Cheeseburger,Food,150.0,2,300.0,GCash,5
+TXN-10400,2026-01-31,13:20:33,Taguig,David,Double Cheeseburger,Food,150.0,1,150.0,GCash,4
+TXN-10401,2026-01-18,10:42:07,Taguig,John,Large Fries,Side,65.0,2,130.0,Security Bank,3
+TXN-10402,2026-02-21,21:28:35,Manila,Mark,Classic Burger,Food,100.0,1,100.0,GoTyme,5
+TXN-10403,2026-01-23,20:31:01,Manila,Maria,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,4
+TXN-10404,2026-03-08,15:05:19,Taguig,Jessica,Onion Rings,Side,75.0,4,300.0,GCash,5
+TXN-10405,2026-03-12,12:50:47,Taguig,Maria,Onion Rings,Side,75.0,3,225.0,Security Bank,2
+TXN-10406,2026-03-28,13:14:53,Taguig,Sarah,Iced Tea,Beverage,50.0,1,50.0,GCash,2
+TXN-10407,2026-03-22,18:41:10,Taguig,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GCash,1
+TXN-10408,2026-03-15,21:31:20,Taguig,David,Large Fries,Side,65.0,2,130.0,Security Bank,1
+TXN-10409,2026-01-27,12:24:14,Taguig,John,Large Fries,Side,65.0,2,130.0,Cash,2
+TXN-10410,2026-01-17,21:40:10,Manila,Sarah,Onion Rings,Side,75.0,4,300.0,Security Bank,5
+TXN-10411,2026-03-25,16:54:59,Taguig,Mark,Iced Tea,Beverage,50.0,4,200.0,Cash,2
+TXN-10412,2026-04-10,21:00:27,Taguig,Maria,Iced Tea,Beverage,50.0,1,50.0,GCash,1
+TXN-10413,2026-02-19,21:45:53,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,GCash,2
+TXN-10414,2026-01-11,20:23:26,Manila,David,Chicken Sandwich,Food,120.0,4,480.0,Cash,2
+TXN-10415,2026-02-02,10:15:38,Manila,Jessica,Classic Burger,Food,100.0,1,100.0,GCash,5
+TXN-10416,2026-02-08,11:22:52,Manila,David,Chicken Sandwich,Food,120.0,3,360.0,Cash,4
+TXN-10417,2026-03-13,17:42:58,Taguig,Jessica,Coke Regular,Beverage,45.0,3,135.0,Cash,1
+TXN-10418,2026-02-25,20:16:24,Taguig,David,Coke Regular,Beverage,45.0,4,180.0,GCash,5
+TXN-10419,2026-02-17,21:45:43,Taguig,David,Classic Burger,Food,100.0,1,100.0,GoTyme,2
+TXN-10420,2026-01-01,15:08:12,Taguig,David,Onion Rings,Side,75.0,2,150.0,Cash,2
+TXN-10421,2026-03-08,16:03:46,Taguig,Jessica,Classic Burger,Food,100.0,3,300.0,Security Bank,4
+TXN-10422,2026-02-21,12:04:36,Taguig,Jessica,Large Fries,Side,65.0,4,260.0,Security Bank,1
+TXN-10423,2026-01-02,14:37:58,Manila,David,Coke Regular,Beverage,45.0,1,45.0,GCash,1
+TXN-10424,2026-04-06,12:40:27,Taguig,Sarah,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10425,2026-01-17,16:37:54,Manila,John,Double Cheeseburger,Food,150.0,2,300.0,GCash,1
+TXN-10426,2026-03-11,18:43:04,Manila,John,Onion Rings,Side,75.0,3,225.0,GoTyme,4
+TXN-10427,2026-02-17,11:20:27,Taguig,John,Large Fries,Side,65.0,4,260.0,Cash,3
+TXN-10428,2026-03-14,16:05:22,Manila,Jessica,Chicken Sandwich,Food,120.0,4,480.0,Cash,3
+TXN-10429,2026-02-02,20:38:09,Taguig,Jessica,Large Fries,Side,65.0,4,260.0,Cash,2
+TXN-10430,2026-01-30,17:23:36,Manila,Sarah,Double Cheeseburger,Food,150.0,2,300.0,Cash,2
+TXN-10431,2026-04-09,11:42:31,Taguig,John,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,1
+TXN-10432,2026-04-07,15:15:05,Manila,John,Coke Regular,Beverage,45.0,2,90.0,Security Bank,3
+TXN-10433,2026-02-10,18:01:28,Taguig,David,Large Fries,Side,65.0,2,130.0,GCash,2
+TXN-10434,2026-01-05,13:34:33,Taguig,Jessica,Large Fries,Side,65.0,2,130.0,GoTyme,4
+TXN-10435,2026-02-11,17:08:40,Taguig,John,Double Cheeseburger,Food,150.0,3,450.0,Cash,2
+TXN-10436,2026-02-17,12:56:48,Taguig,Maria,Chicken Sandwich,Food,120.0,3,360.0,Cash,2
+TXN-10437,2026-01-19,18:47:25,Taguig,Sarah,Onion Rings,Side,75.0,4,300.0,GoTyme,3
+TXN-10438,2026-02-24,19:42:50,Manila,Maria,Iced Tea,Beverage,50.0,4,200.0,GoTyme,3
+TXN-10439,2026-03-14,17:07:23,Manila,Maria,Onion Rings,Side,75.0,3,225.0,GCash,5
+TXN-10440,2026-01-25,14:56:24,Manila,Sarah,Large Fries,Side,65.0,1,65.0,GoTyme,4
+TXN-10441,2026-02-14,14:12:53,Taguig,Maria,Onion Rings,Side,75.0,3,225.0,Cash,3
+TXN-10442,2026-03-19,11:12:24,Manila,John,Double Cheeseburger,Food,150.0,2,300.0,Cash,1
+TXN-10443,2026-02-27,21:43:21,Taguig,Jessica,Double Cheeseburger,Food,150.0,3,450.0,Cash,4
+TXN-10444,2026-01-06,22:39:30,Taguig,Sarah,Large Fries,Side,65.0,2,130.0,Cash,4
+TXN-10445,2026-01-25,13:02:20,Manila,David,Large Fries,Side,65.0,4,260.0,Cash,3
+TXN-10446,2026-02-25,22:14:51,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,GCash,4
+TXN-10447,2026-03-28,19:03:33,Taguig,Sarah,Iced Tea,Beverage,50.0,4,200.0,Cash,3
+TXN-10448,2026-04-10,14:13:15,Manila,Mark,Coke Regular,Beverage,45.0,2,90.0,GCash,2
+TXN-10449,2026-03-31,12:53:24,Taguig,Mark,Large Fries,Side,65.0,2,130.0,Cash,5
+TXN-10450,2026-02-16,14:16:29,Taguig,Jessica,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,2
+TXN-10451,2026-02-12,18:11:26,Taguig,John,Onion Rings,Side,75.0,1,75.0,Security Bank,3
+TXN-10452,2026-01-04,16:43:25,Taguig,Jessica,Large Fries,Side,65.0,3,195.0,Security Bank,3
+TXN-10453,2026-01-30,12:22:09,Taguig,Jessica,Classic Burger,Food,100.0,4,400.0,Security Bank,2
+TXN-10454,2026-03-23,14:56:49,Manila,Jessica,Coke Regular,Beverage,45.0,4,180.0,GCash,1
+TXN-10455,2026-01-16,13:10:42,Manila,Jessica,Classic Burger,Food,100.0,3,300.0,GCash,1
+TXN-10456,2026-03-05,17:00:28,Taguig,David,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10457,2026-01-22,14:03:17,Taguig,David,Iced Tea,Beverage,50.0,1,50.0,Cash,3
+TXN-10458,2026-03-12,18:14:00,Manila,Sarah,Onion Rings,Side,75.0,4,300.0,Security Bank,4
+TXN-10459,2026-02-07,12:50:30,Manila,Mark,Large Fries,Side,65.0,2,130.0,GCash,3
+TXN-10460,2026-01-29,15:41:46,Taguig,Jessica,Classic Burger,Food,100.0,3,300.0,Cash,4
+TXN-10461,2026-01-11,12:00:10,Manila,Sarah,Onion Rings,Side,75.0,1,75.0,Cash,2
+TXN-10462,2026-01-23,22:39:09,Taguig,Mark,Double Cheeseburger,Food,150.0,3,450.0,GCash,5
+TXN-10463,2026-03-31,12:39:48,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Security Bank,4
+TXN-10464,2026-01-16,10:28:51,Taguig,John,Chicken Sandwich,Food,120.0,2,240.0,GoTyme,1
+TXN-10465,2026-01-16,21:15:55,Manila,David,Coke Regular,Beverage,45.0,3,135.0,Cash,3
+TXN-10466,2026-01-14,13:17:47,Taguig,Maria,Onion Rings,Side,75.0,4,300.0,GoTyme,2
+TXN-10467,2026-02-21,20:58:35,Manila,Mark,Onion Rings,Side,75.0,1,75.0,Security Bank,1
+TXN-10468,2026-02-05,17:52:51,Manila,Maria,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,2
+TXN-10469,2026-02-14,12:39:23,Taguig,John,Onion Rings,Side,75.0,4,300.0,GoTyme,5
+TXN-10470,2026-03-07,15:33:09,Manila,Mark,Double Cheeseburger,Food,150.0,3,450.0,Security Bank,3
+TXN-10471,2026-01-08,18:27:46,Taguig,Maria,Double Cheeseburger,Food,150.0,3,450.0,Cash,3
+TXN-10472,2026-01-25,15:23:48,Manila,David,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,5
+TXN-10473,2026-04-06,19:02:46,Taguig,David,Coke Regular,Beverage,45.0,1,45.0,Security Bank,3
+TXN-10474,2026-03-10,21:20:43,Manila,Sarah,Large Fries,Side,65.0,4,260.0,GoTyme,4
+TXN-10475,2026-01-27,16:11:37,Taguig,Maria,Classic Burger,Food,100.0,2,200.0,Cash,2
+TXN-10476,2026-02-12,10:11:53,Manila,Jessica,Large Fries,Side,65.0,1,65.0,Security Bank,1
+TXN-10477,2026-04-09,18:33:32,Taguig,Maria,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10478,2026-03-12,13:33:06,Manila,Mark,Classic Burger,Food,100.0,1,100.0,Security Bank,4
+TXN-10479,2026-04-01,19:00:06,Taguig,Mark,Chicken Sandwich,Food,120.0,2,240.0,GCash,1
+TXN-10480,2026-03-06,11:40:25,Taguig,Maria,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,1
+TXN-10481,2026-04-07,13:22:17,Taguig,John,Coke Regular,Beverage,45.0,4,180.0,GoTyme,5
+TXN-10482,2026-02-26,18:50:56,Manila,David,Classic Burger,Food,100.0,4,400.0,Security Bank,4
+TXN-10483,2026-02-23,20:02:45,Taguig,Mark,Double Cheeseburger,Food,150.0,3,450.0,Cash,1
+TXN-10484,2026-03-03,11:29:21,Manila,David,Classic Burger,Food,100.0,3,300.0,Cash,1
+TXN-10485,2026-04-04,10:36:00,Taguig,Mark,Onion Rings,Side,75.0,3,225.0,Security Bank,4
+TXN-10486,2026-02-07,11:50:52,Manila,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,3
+TXN-10487,2026-04-08,14:18:39,Taguig,Jessica,Iced Tea,Beverage,50.0,3,150.0,GCash,1
+TXN-10488,2026-01-29,10:55:40,Manila,Mark,Iced Tea,Beverage,50.0,2,100.0,GoTyme,2
+TXN-10489,2026-03-19,22:08:18,Manila,David,Iced Tea,Beverage,50.0,4,200.0,GCash,4
+TXN-10490,2026-01-11,13:05:29,Taguig,Sarah,Chicken Sandwich,Food,120.0,3,360.0,Cash,1
+TXN-10491,2026-01-04,18:49:10,Manila,Mark,Classic Burger,Food,100.0,3,300.0,GoTyme,5
+TXN-10492,2026-02-10,10:13:06,Manila,John,Iced Tea,Beverage,50.0,1,50.0,GCash,2
+TXN-10493,2026-02-05,11:00:55,Taguig,Jessica,Large Fries,Side,65.0,2,130.0,Security Bank,1
+TXN-10494,2026-03-04,17:47:53,Manila,Mark,Coke Regular,Beverage,45.0,4,180.0,Cash,2
+TXN-10495,2026-03-01,13:04:56,Manila,Sarah,Large Fries,Side,65.0,1,65.0,Security Bank,2
+TXN-10496,2026-03-05,12:16:20,Manila,John,Iced Tea,Beverage,50.0,1,50.0,Cash,3
+TXN-10497,2026-03-23,15:50:09,Taguig,Maria,Coke Regular,Beverage,45.0,4,180.0,GoTyme,2
+TXN-10498,2026-02-07,16:06:23,Manila,Sarah,Onion Rings,Side,75.0,1,75.0,GoTyme,3
+TXN-10499,2026-02-10,12:59:54,Taguig,Sarah,Large Fries,Side,65.0,2,130.0,Cash,4
+TXN-10500,2026-01-19,12:19:58,Manila,John,Classic Burger,Food,100.0,2,200.0,Cash,3
+TXN-10501,2026-02-04,21:01:36,Manila,Sarah,Classic Burger,Food,100.0,3,300.0,Cash,5
+TXN-10502,2026-01-08,18:04:32,Manila,John,Large Fries,Side,65.0,1,65.0,GoTyme,1
+TXN-10503,2026-03-26,13:46:25,Taguig,Mark,Iced Tea,Beverage,50.0,3,150.0,GCash,4
+TXN-10504,2026-03-21,15:34:20,Manila,John,Classic Burger,Food,100.0,1,100.0,Security Bank,4
+TXN-10505,2026-02-18,16:36:06,Manila,John,Onion Rings,Side,75.0,2,150.0,Security Bank,5
+TXN-10506,2026-04-09,22:50:40,Taguig,Jessica,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,3
+TXN-10507,2026-03-02,14:05:29,Manila,John,Iced Tea,Beverage,50.0,2,100.0,Security Bank,1
+TXN-10508,2026-02-11,20:40:34,Taguig,John,Onion Rings,Side,75.0,1,75.0,Cash,3
+TXN-10509,2026-04-11,11:02:50,Taguig,Maria,Coke Regular,Beverage,45.0,2,90.0,GCash,2
+TXN-10510,2026-03-17,16:30:16,Manila,Mark,Onion Rings,Side,75.0,1,75.0,Security Bank,3
+TXN-10511,2026-01-12,10:17:08,Taguig,Jessica,Iced Tea,Beverage,50.0,3,150.0,GCash,4
+TXN-10512,2026-01-02,20:57:11,Manila,Maria,Coke Regular,Beverage,45.0,1,45.0,Cash,1
+TXN-10513,2026-03-05,16:23:34,Taguig,David,Iced Tea,Beverage,50.0,3,150.0,Security Bank,3
+TXN-10514,2026-01-29,14:14:41,Taguig,Mark,Classic Burger,Food,100.0,1,100.0,GoTyme,1
+TXN-10515,2026-03-31,10:31:08,Manila,Mark,Double Cheeseburger,Food,150.0,3,450.0,GCash,1
+TXN-10516,2026-03-15,13:46:41,Taguig,David,Iced Tea,Beverage,50.0,2,100.0,Cash,2
+TXN-10517,2026-03-12,17:13:46,Taguig,John,Iced Tea,Beverage,50.0,3,150.0,GCash,2
+TXN-10518,2026-01-16,16:20:23,Taguig,Maria,Classic Burger,Food,100.0,2,200.0,Security Bank,4
+TXN-10519,2026-03-27,13:27:05,Taguig,Sarah,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,5
+TXN-10520,2026-04-06,19:13:07,Taguig,Jessica,Classic Burger,Food,100.0,3,300.0,GoTyme,1
+TXN-10521,2026-03-06,10:15:26,Manila,Sarah,Coke Regular,Beverage,45.0,1,45.0,Cash,5
+TXN-10522,2026-02-03,20:41:16,Taguig,David,Classic Burger,Food,100.0,1,100.0,Cash,4
+TXN-10523,2026-01-16,10:36:10,Manila,Mark,Classic Burger,Food,100.0,4,400.0,GoTyme,1
+TXN-10524,2026-02-06,17:49:37,Taguig,Mark,Double Cheeseburger,Food,150.0,1,150.0,GoTyme,1
+TXN-10525,2026-01-28,13:06:34,Manila,Jessica,Classic Burger,Food,100.0,4,400.0,Cash,5
+TXN-10526,2026-03-16,15:47:27,Manila,Mark,Iced Tea,Beverage,50.0,1,50.0,GCash,3
+TXN-10527,2026-01-20,17:47:50,Taguig,Mark,Double Cheeseburger,Food,150.0,1,150.0,GCash,2
+TXN-10528,2026-04-02,17:36:32,Taguig,Jessica,Large Fries,Side,65.0,2,130.0,GoTyme,3
+TXN-10529,2026-01-17,18:09:06,Taguig,Maria,Chicken Sandwich,Food,120.0,4,480.0,GCash,5
+TXN-10530,2026-03-23,16:05:32,Manila,Maria,Double Cheeseburger,Food,150.0,1,150.0,Cash,2
+TXN-10531,2026-01-18,15:05:58,Taguig,Jessica,Coke Regular,Beverage,45.0,4,180.0,Security Bank,3
+TXN-10532,2026-01-11,10:08:51,Manila,David,Large Fries,Side,65.0,2,130.0,Security Bank,2
+TXN-10533,2026-02-28,19:08:33,Manila,Mark,Double Cheeseburger,Food,150.0,2,300.0,GCash,1
+TXN-10534,2026-03-27,14:55:11,Manila,Mark,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10535,2026-03-30,17:12:35,Taguig,David,Chicken Sandwich,Food,120.0,2,240.0,GoTyme,2
+TXN-10536,2026-01-23,12:06:16,Taguig,Maria,Iced Tea,Beverage,50.0,3,150.0,GoTyme,2
+TXN-10537,2026-01-16,18:22:44,Manila,John,Coke Regular,Beverage,45.0,3,135.0,GoTyme,2
+TXN-10538,2026-02-28,11:17:17,Manila,John,Onion Rings,Side,75.0,2,150.0,GoTyme,3
+TXN-10539,2026-03-09,20:36:31,Taguig,John,Onion Rings,Side,75.0,3,225.0,GCash,4
+TXN-10540,2026-03-26,19:17:01,Manila,Maria,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,3
+TXN-10541,2026-01-05,10:11:18,Taguig,Maria,Classic Burger,Food,100.0,4,400.0,Security Bank,5
+TXN-10542,2026-02-17,22:02:41,Manila,David,Coke Regular,Beverage,45.0,1,45.0,GCash,3
+TXN-10543,2026-03-27,22:33:34,Taguig,Mark,Large Fries,Side,65.0,4,260.0,GoTyme,2
+TXN-10544,2026-01-14,18:05:50,Manila,David,Classic Burger,Food,100.0,2,200.0,GCash,1
+TXN-10545,2026-01-12,13:31:47,Taguig,David,Classic Burger,Food,100.0,1,100.0,Security Bank,3
+TXN-10546,2026-02-28,13:15:34,Manila,Maria,Coke Regular,Beverage,45.0,2,90.0,Cash,3
+TXN-10547,2026-02-11,17:34:57,Taguig,John,Iced Tea,Beverage,50.0,2,100.0,GCash,2
+TXN-10548,2026-02-14,11:21:33,Taguig,Sarah,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10549,2026-02-24,22:11:56,Manila,Mark,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,1
+TXN-10550,2026-02-24,20:17:27,Manila,Maria,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,5
+TXN-10551,2026-01-06,13:41:04,Taguig,John,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,3
+TXN-10552,2026-03-10,13:45:16,Manila,Sarah,Onion Rings,Side,75.0,3,225.0,Security Bank,1
+TXN-10553,2026-01-19,22:07:27,Taguig,Sarah,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10554,2026-01-25,16:31:13,Manila,Maria,Onion Rings,Side,75.0,4,300.0,Cash,4
+TXN-10555,2026-03-01,18:02:06,Taguig,Jessica,Onion Rings,Side,75.0,1,75.0,Security Bank,4
+TXN-10556,2026-01-31,12:27:29,Taguig,Mark,Iced Tea,Beverage,50.0,4,200.0,GCash,1
+TXN-10557,2026-02-03,22:23:30,Taguig,Sarah,Double Cheeseburger,Food,150.0,1,150.0,Cash,5
+TXN-10558,2026-01-10,21:14:53,Taguig,Maria,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,1
+TXN-10559,2026-01-04,22:09:34,Taguig,Maria,Large Fries,Side,65.0,4,260.0,Cash,2
+TXN-10560,2026-02-23,16:41:13,Taguig,John,Classic Burger,Food,100.0,4,400.0,GCash,3
+TXN-10561,2026-01-31,17:55:34,Manila,Jessica,Onion Rings,Side,75.0,2,150.0,Security Bank,5
+TXN-10562,2026-01-31,14:12:41,Manila,Mark,Coke Regular,Beverage,45.0,2,90.0,GCash,2
+TXN-10563,2026-01-21,21:18:36,Manila,David,Coke Regular,Beverage,45.0,2,90.0,GoTyme,5
+TXN-10564,2026-01-04,12:32:50,Taguig,John,Large Fries,Side,65.0,4,260.0,Security Bank,2
+TXN-10565,2026-03-04,18:38:17,Taguig,Sarah,Coke Regular,Beverage,45.0,3,135.0,Security Bank,3
+TXN-10566,2026-03-22,22:41:55,Taguig,Sarah,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,3
+TXN-10567,2026-02-10,18:32:47,Taguig,John,Coke Regular,Beverage,45.0,3,135.0,Security Bank,4
+TXN-10568,2026-04-04,10:17:04,Manila,Maria,Classic Burger,Food,100.0,4,400.0,GoTyme,2
+TXN-10569,2026-04-01,11:00:04,Manila,Sarah,Classic Burger,Food,100.0,2,200.0,Security Bank,4
+TXN-10570,2026-01-08,11:34:10,Taguig,Jessica,Onion Rings,Side,75.0,4,300.0,Cash,2
+TXN-10571,2026-01-28,14:13:11,Manila,Mark,Double Cheeseburger,Food,150.0,2,300.0,Security Bank,4
+TXN-10572,2026-03-18,21:39:59,Manila,Jessica,Iced Tea,Beverage,50.0,4,200.0,GoTyme,3
+TXN-10573,2026-01-20,21:00:06,Taguig,Sarah,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,5
+TXN-10574,2026-03-01,13:41:52,Manila,David,Onion Rings,Side,75.0,2,150.0,Cash,4
+TXN-10575,2026-01-23,12:43:53,Taguig,Mark,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,2
+TXN-10576,2026-01-10,21:56:41,Manila,Mark,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,2
+TXN-10577,2026-04-08,17:15:02,Taguig,John,Coke Regular,Beverage,45.0,1,45.0,Cash,3
+TXN-10578,2026-02-19,20:43:34,Taguig,John,Coke Regular,Beverage,45.0,1,45.0,Cash,2
+TXN-10579,2026-01-30,16:53:55,Taguig,David,Iced Tea,Beverage,50.0,2,100.0,Cash,1
+TXN-10580,2026-03-06,22:06:02,Taguig,Maria,Double Cheeseburger,Food,150.0,4,600.0,Cash,5
+TXN-10581,2026-01-06,11:43:40,Manila,Mark,Onion Rings,Side,75.0,1,75.0,Cash,4
+TXN-10582,2026-02-11,14:29:05,Taguig,David,Iced Tea,Beverage,50.0,1,50.0,GoTyme,5
+TXN-10583,2026-02-28,21:35:58,Taguig,John,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10584,2026-02-12,22:00:42,Taguig,John,Large Fries,Side,65.0,4,260.0,Security Bank,4
+TXN-10585,2026-02-15,19:48:26,Manila,Mark,Classic Burger,Food,100.0,3,300.0,Security Bank,4
+TXN-10586,2026-02-10,10:07:34,Taguig,Jessica,Iced Tea,Beverage,50.0,4,200.0,GCash,1
+TXN-10587,2026-03-04,18:19:07,Manila,Sarah,Iced Tea,Beverage,50.0,2,100.0,Security Bank,3
+TXN-10588,2026-03-04,15:50:54,Taguig,John,Onion Rings,Side,75.0,2,150.0,Security Bank,2
+TXN-10589,2026-04-02,12:46:44,Manila,Maria,Chicken Sandwich,Food,120.0,3,360.0,Cash,1
+TXN-10590,2026-02-13,20:57:12,Manila,Maria,Large Fries,Side,65.0,1,65.0,Cash,1
+TXN-10591,2026-02-12,14:56:50,Taguig,John,Onion Rings,Side,75.0,1,75.0,Security Bank,5
+TXN-10592,2026-01-07,17:27:22,Manila,Jessica,Double Cheeseburger,Food,150.0,4,600.0,GCash,5
+TXN-10593,2026-01-03,16:45:29,Taguig,Jessica,Double Cheeseburger,Food,150.0,2,300.0,Cash,5
+TXN-10594,2026-03-14,15:02:30,Taguig,David,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,1
+TXN-10595,2026-02-22,21:56:24,Taguig,Maria,Double Cheeseburger,Food,150.0,3,450.0,Security Bank,2
+TXN-10596,2026-03-06,10:52:31,Manila,David,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,4
+TXN-10597,2026-03-10,16:30:18,Manila,Maria,Large Fries,Side,65.0,2,130.0,GCash,5
+TXN-10598,2026-03-07,11:34:42,Taguig,Sarah,Coke Regular,Beverage,45.0,3,135.0,GoTyme,2
+TXN-10599,2026-03-06,17:59:42,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,GCash,3
+TXN-10600,2026-03-08,19:00:10,Manila,Mark,Chicken Sandwich,Food,120.0,2,240.0,Cash,5
+TXN-10601,2026-01-13,18:00:29,Taguig,David,Chicken Sandwich,Food,120.0,4,480.0,GCash,4
+TXN-10602,2026-02-10,16:48:55,Taguig,John,Coke Regular,Beverage,45.0,4,180.0,Security Bank,3
+TXN-10603,2026-01-31,19:14:41,Taguig,David,Coke Regular,Beverage,45.0,3,135.0,Security Bank,3
+TXN-10604,2026-03-17,20:22:36,Manila,John,Classic Burger,Food,100.0,4,400.0,GCash,4
+TXN-10605,2026-01-09,22:20:49,Manila,Jessica,Classic Burger,Food,100.0,4,400.0,GCash,5
+TXN-10606,2026-04-02,20:02:56,Manila,David,Coke Regular,Beverage,45.0,3,135.0,GCash,1
+TXN-10607,2026-04-03,13:57:42,Taguig,Jessica,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,4
+TXN-10608,2026-02-14,21:51:51,Taguig,Sarah,Chicken Sandwich,Food,120.0,3,360.0,GCash,4
+TXN-10609,2026-03-04,11:31:58,Taguig,Sarah,Onion Rings,Side,75.0,1,75.0,Cash,4
+TXN-10610,2026-02-24,10:02:39,Manila,Mark,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10611,2026-02-10,17:45:43,Taguig,David,Classic Burger,Food,100.0,2,200.0,GoTyme,2
+TXN-10612,2026-02-23,15:49:08,Taguig,Jessica,Coke Regular,Beverage,45.0,4,180.0,GCash,1
+TXN-10613,2026-01-11,20:57:38,Taguig,John,Large Fries,Side,65.0,4,260.0,Cash,5
+TXN-10614,2026-03-25,19:04:00,Taguig,Sarah,Onion Rings,Side,75.0,4,300.0,GoTyme,5
+TXN-10615,2026-03-10,20:05:28,Manila,Sarah,Onion Rings,Side,75.0,2,150.0,Security Bank,2
+TXN-10616,2026-03-29,16:13:10,Manila,John,Classic Burger,Food,100.0,1,100.0,GoTyme,4
+TXN-10617,2026-03-17,18:11:46,Taguig,Jessica,Double Cheeseburger,Food,150.0,1,150.0,GCash,1
+TXN-10618,2026-02-19,19:40:05,Manila,Jessica,Large Fries,Side,65.0,2,130.0,Cash,5
+TXN-10619,2026-04-10,20:51:50,Manila,David,Onion Rings,Side,75.0,1,75.0,GCash,5
+TXN-10620,2026-03-13,17:07:58,Taguig,David,Classic Burger,Food,100.0,2,200.0,Security Bank,4
+TXN-10621,2026-03-28,20:28:01,Taguig,Maria,Onion Rings,Side,75.0,1,75.0,Security Bank,2
+TXN-10622,2026-01-09,22:07:19,Manila,Maria,Iced Tea,Beverage,50.0,3,150.0,Security Bank,1
+TXN-10623,2026-04-07,14:55:15,Taguig,Mark,Large Fries,Side,65.0,3,195.0,GCash,2
+TXN-10624,2026-01-08,12:59:50,Manila,Sarah,Large Fries,Side,65.0,2,130.0,GoTyme,2
+TXN-10625,2026-02-10,12:59:03,Taguig,David,Iced Tea,Beverage,50.0,1,50.0,GCash,1
+TXN-10626,2026-03-28,12:55:20,Manila,Jessica,Chicken Sandwich,Food,120.0,4,480.0,Cash,1
+TXN-10627,2026-02-06,16:43:01,Taguig,John,Iced Tea,Beverage,50.0,1,50.0,GoTyme,5
+TXN-10628,2026-02-01,14:02:33,Manila,Jessica,Coke Regular,Beverage,45.0,3,135.0,Security Bank,5
+TXN-10629,2026-01-04,15:38:44,Manila,Sarah,Coke Regular,Beverage,45.0,3,135.0,GCash,1
+TXN-10630,2026-01-31,13:38:23,Manila,Maria,Classic Burger,Food,100.0,1,100.0,Security Bank,3
+TXN-10631,2026-01-18,12:56:12,Taguig,Jessica,Large Fries,Side,65.0,1,65.0,Security Bank,5
+TXN-10632,2026-01-24,19:34:39,Manila,Mark,Chicken Sandwich,Food,120.0,4,480.0,Cash,3
+TXN-10633,2026-01-16,10:54:12,Manila,Sarah,Chicken Sandwich,Food,120.0,4,480.0,GoTyme,1
+TXN-10634,2026-01-05,18:07:47,Taguig,Maria,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10635,2026-01-31,13:22:45,Taguig,John,Onion Rings,Side,75.0,1,75.0,Cash,2
+TXN-10636,2026-01-15,14:24:12,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Cash,1
+TXN-10637,2026-03-14,10:34:20,Manila,Mark,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,4
+TXN-10638,2026-03-03,17:34:14,Taguig,Sarah,Iced Tea,Beverage,50.0,2,100.0,Cash,3
+TXN-10639,2026-03-12,12:31:53,Taguig,John,Iced Tea,Beverage,50.0,1,50.0,Cash,1
+TXN-10640,2026-03-06,10:44:29,Taguig,Mark,Onion Rings,Side,75.0,4,300.0,GoTyme,1
+TXN-10641,2026-01-01,14:57:56,Taguig,Maria,Large Fries,Side,65.0,3,195.0,GoTyme,5
+TXN-10642,2026-03-26,16:09:19,Taguig,Mark,Iced Tea,Beverage,50.0,2,100.0,Cash,5
+TXN-10643,2026-01-01,20:45:29,Manila,Sarah,Double Cheeseburger,Food,150.0,1,150.0,GoTyme,5
+TXN-10644,2026-03-15,11:19:29,Taguig,David,Large Fries,Side,65.0,3,195.0,GoTyme,4
+TXN-10645,2026-03-31,10:36:49,Manila,Mark,Chicken Sandwich,Food,120.0,2,240.0,Cash,5
+TXN-10646,2026-03-06,21:28:14,Manila,Mark,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,1
+TXN-10647,2026-03-27,12:19:19,Manila,Maria,Iced Tea,Beverage,50.0,1,50.0,Cash,5
+TXN-10648,2026-01-09,13:37:14,Taguig,Maria,Large Fries,Side,65.0,1,65.0,GoTyme,2
+TXN-10649,2026-03-09,19:24:53,Manila,John,Onion Rings,Side,75.0,4,300.0,Security Bank,5
+TXN-10650,2026-02-18,21:53:47,Manila,Maria,Onion Rings,Side,75.0,1,75.0,GCash,4
+TXN-10651,2026-01-20,15:01:31,Taguig,Jessica,Coke Regular,Beverage,45.0,1,45.0,Security Bank,2
+TXN-10652,2026-01-05,10:43:45,Manila,Sarah,Chicken Sandwich,Food,120.0,2,240.0,GoTyme,1
+TXN-10653,2026-03-11,13:04:21,Manila,Sarah,Classic Burger,Food,100.0,4,400.0,Security Bank,1
+TXN-10654,2026-02-15,18:56:04,Taguig,David,Coke Regular,Beverage,45.0,2,90.0,Cash,3
+TXN-10655,2026-03-14,10:57:40,Manila,David,Onion Rings,Side,75.0,3,225.0,GCash,2
+TXN-10656,2026-01-08,16:14:17,Manila,Sarah,Large Fries,Side,65.0,1,65.0,GCash,3
+TXN-10657,2026-02-23,11:04:40,Manila,David,Onion Rings,Side,75.0,3,225.0,GCash,2
+TXN-10658,2026-03-19,15:42:16,Taguig,John,Large Fries,Side,65.0,2,130.0,GoTyme,2
+TXN-10659,2026-04-08,22:21:48,Taguig,Maria,Coke Regular,Beverage,45.0,1,45.0,GoTyme,4
+TXN-10660,2026-01-26,11:25:34,Taguig,Sarah,Chicken Sandwich,Food,120.0,1,120.0,GCash,3
+TXN-10661,2026-01-20,17:05:36,Manila,David,Onion Rings,Side,75.0,2,150.0,Security Bank,4
+TXN-10662,2026-04-08,21:45:34,Manila,Sarah,Iced Tea,Beverage,50.0,2,100.0,GCash,2
+TXN-10663,2026-03-23,21:39:56,Taguig,Jessica,Large Fries,Side,65.0,2,130.0,Security Bank,1
+TXN-10664,2026-01-15,20:47:06,Manila,Mark,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,2
+TXN-10665,2026-01-26,12:12:08,Manila,Maria,Classic Burger,Food,100.0,2,200.0,GoTyme,4
+TXN-10666,2026-03-13,13:59:23,Taguig,Sarah,Large Fries,Side,65.0,1,65.0,Security Bank,3
+TXN-10667,2026-03-17,11:18:43,Taguig,Mark,Coke Regular,Beverage,45.0,2,90.0,GCash,3
+TXN-10668,2026-03-13,22:55:15,Manila,David,Classic Burger,Food,100.0,1,100.0,GoTyme,4
+TXN-10669,2026-02-21,19:57:30,Manila,Mark,Classic Burger,Food,100.0,1,100.0,Cash,3
+TXN-10670,2026-02-13,15:12:49,Manila,Maria,Double Cheeseburger,Food,150.0,2,300.0,Cash,5
+TXN-10671,2026-01-29,11:53:05,Taguig,Sarah,Onion Rings,Side,75.0,2,150.0,GoTyme,1
+TXN-10672,2026-01-01,13:19:10,Taguig,Jessica,Large Fries,Side,65.0,4,260.0,GCash,1
+TXN-10673,2026-03-23,14:06:35,Taguig,David,Classic Burger,Food,100.0,1,100.0,Cash,1
+TXN-10674,2026-03-12,13:39:13,Taguig,Sarah,Double Cheeseburger,Food,150.0,2,300.0,Cash,3
+TXN-10675,2026-04-02,13:20:39,Manila,Maria,Coke Regular,Beverage,45.0,2,90.0,Security Bank,3
+TXN-10676,2026-02-21,17:54:28,Taguig,David,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,2
+TXN-10677,2026-03-23,21:46:05,Taguig,John,Iced Tea,Beverage,50.0,4,200.0,GCash,2
+TXN-10678,2026-03-06,11:21:14,Taguig,Mark,Iced Tea,Beverage,50.0,4,200.0,GoTyme,1
+TXN-10679,2026-02-27,20:45:30,Taguig,Maria,Large Fries,Side,65.0,3,195.0,GCash,5
+TXN-10680,2026-04-04,18:06:44,Taguig,John,Classic Burger,Food,100.0,1,100.0,GoTyme,2
+TXN-10681,2026-03-23,18:45:32,Manila,Sarah,Iced Tea,Beverage,50.0,3,150.0,Cash,2
+TXN-10682,2026-01-28,20:22:00,Manila,Jessica,Onion Rings,Side,75.0,2,150.0,Security Bank,3
+TXN-10683,2026-01-26,15:59:34,Taguig,David,Iced Tea,Beverage,50.0,4,200.0,GCash,5
+TXN-10684,2026-01-23,17:57:58,Manila,Mark,Iced Tea,Beverage,50.0,4,200.0,GCash,1
+TXN-10685,2026-03-27,18:59:27,Taguig,David,Iced Tea,Beverage,50.0,3,150.0,GoTyme,2
+TXN-10686,2026-03-03,11:31:25,Taguig,Sarah,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,5
+TXN-10687,2026-03-22,20:08:09,Manila,David,Classic Burger,Food,100.0,2,200.0,GCash,5
+TXN-10688,2026-01-15,10:11:13,Manila,Mark,Onion Rings,Side,75.0,4,300.0,GoTyme,1
+TXN-10689,2026-03-06,15:34:35,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,GCash,5
+TXN-10690,2026-02-16,13:27:38,Taguig,David,Large Fries,Side,65.0,2,130.0,GCash,5
+TXN-10691,2026-02-01,20:53:37,Taguig,Jessica,Large Fries,Side,65.0,3,195.0,GCash,5
+TXN-10692,2026-04-06,20:40:12,Manila,Maria,Large Fries,Side,65.0,4,260.0,Cash,2
+TXN-10693,2026-02-11,16:00:09,Taguig,Sarah,Coke Regular,Beverage,45.0,3,135.0,GoTyme,1
+TXN-10694,2026-01-12,19:16:38,Taguig,Maria,Iced Tea,Beverage,50.0,3,150.0,Security Bank,5
+TXN-10695,2026-03-14,15:38:50,Taguig,Sarah,Coke Regular,Beverage,45.0,1,45.0,Security Bank,5
+TXN-10696,2026-03-18,19:26:43,Manila,Jessica,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,2
+TXN-10697,2026-02-06,16:18:17,Taguig,Maria,Large Fries,Side,65.0,4,260.0,GCash,1
+TXN-10698,2026-03-19,15:04:37,Taguig,John,Onion Rings,Side,75.0,3,225.0,Security Bank,3
+TXN-10699,2026-02-16,11:03:01,Manila,Mark,Classic Burger,Food,100.0,1,100.0,Security Bank,2
+TXN-10700,2026-01-09,16:07:51,Taguig,John,Iced Tea,Beverage,50.0,4,200.0,GoTyme,1
+TXN-10701,2026-01-07,14:17:45,Taguig,David,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,5
+TXN-10702,2026-01-08,21:28:06,Manila,Jessica,Onion Rings,Side,75.0,3,225.0,GCash,1
+TXN-10703,2026-01-14,17:21:49,Taguig,John,Iced Tea,Beverage,50.0,4,200.0,GoTyme,1
+TXN-10704,2026-04-09,19:16:24,Manila,Sarah,Coke Regular,Beverage,45.0,2,90.0,GCash,1
+TXN-10705,2026-03-27,18:44:41,Manila,David,Coke Regular,Beverage,45.0,4,180.0,Security Bank,3
+TXN-10706,2026-01-29,16:15:41,Taguig,David,Onion Rings,Side,75.0,2,150.0,Security Bank,1
+TXN-10707,2026-01-15,16:40:29,Taguig,John,Coke Regular,Beverage,45.0,3,135.0,GCash,3
+TXN-10708,2026-01-12,10:25:21,Taguig,John,Large Fries,Side,65.0,4,260.0,Cash,5
+TXN-10709,2026-03-08,11:12:03,Taguig,Jessica,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,3
+TXN-10710,2026-04-05,21:43:42,Manila,Mark,Classic Burger,Food,100.0,1,100.0,Cash,5
+TXN-10711,2026-01-24,21:49:45,Taguig,John,Double Cheeseburger,Food,150.0,3,450.0,Security Bank,5
+TXN-10712,2026-02-13,19:54:23,Manila,John,Iced Tea,Beverage,50.0,2,100.0,Cash,3
+TXN-10713,2026-01-21,16:11:20,Taguig,Maria,Classic Burger,Food,100.0,4,400.0,Cash,2
+TXN-10714,2026-01-14,19:45:00,Taguig,Sarah,Classic Burger,Food,100.0,4,400.0,Cash,4
+TXN-10715,2026-03-01,21:34:14,Taguig,Maria,Double Cheeseburger,Food,150.0,2,300.0,GCash,1
+TXN-10716,2026-01-24,11:55:47,Manila,Maria,Onion Rings,Side,75.0,3,225.0,Cash,4
+TXN-10717,2026-01-25,18:39:42,Taguig,David,Classic Burger,Food,100.0,1,100.0,Cash,1
+TXN-10718,2026-02-09,12:19:09,Taguig,Mark,Double Cheeseburger,Food,150.0,1,150.0,Cash,1
+TXN-10719,2026-02-21,20:56:41,Taguig,Sarah,Classic Burger,Food,100.0,4,400.0,Security Bank,5
+TXN-10720,2026-02-19,15:44:22,Taguig,Jessica,Chicken Sandwich,Food,120.0,2,240.0,Cash,1
+TXN-10721,2026-04-07,17:43:10,Manila,Jessica,Onion Rings,Side,75.0,4,300.0,Security Bank,1
+TXN-10722,2026-01-28,16:54:05,Taguig,John,Large Fries,Side,65.0,2,130.0,Cash,3
+TXN-10723,2026-03-26,21:22:01,Manila,John,Classic Burger,Food,100.0,1,100.0,Cash,4
+TXN-10724,2026-02-01,15:45:25,Manila,Jessica,Chicken Sandwich,Food,120.0,3,360.0,GCash,3
+TXN-10725,2026-02-03,14:24:31,Manila,John,Large Fries,Side,65.0,2,130.0,Security Bank,1
+TXN-10726,2026-01-20,14:43:06,Manila,Mark,Large Fries,Side,65.0,1,65.0,Cash,5
+TXN-10727,2026-01-28,13:52:43,Manila,Maria,Iced Tea,Beverage,50.0,4,200.0,Security Bank,3
+TXN-10728,2026-01-31,14:01:06,Manila,John,Classic Burger,Food,100.0,2,200.0,Security Bank,3
+TXN-10729,2026-02-22,18:29:08,Taguig,David,Double Cheeseburger,Food,150.0,3,450.0,GoTyme,2
+TXN-10730,2026-01-02,18:38:07,Manila,John,Classic Burger,Food,100.0,4,400.0,GCash,1
+TXN-10731,2026-03-16,14:25:28,Manila,Sarah,Chicken Sandwich,Food,120.0,4,480.0,GCash,5
+TXN-10732,2026-01-18,20:26:23,Manila,Mark,Large Fries,Side,65.0,1,65.0,GCash,3
+TXN-10733,2026-01-17,10:01:50,Taguig,Sarah,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10734,2026-04-03,20:30:37,Taguig,Sarah,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,5
+TXN-10735,2026-02-06,13:01:48,Manila,David,Iced Tea,Beverage,50.0,3,150.0,GCash,1
+TXN-10736,2026-03-11,16:49:17,Taguig,Mark,Classic Burger,Food,100.0,2,200.0,GoTyme,2
+TXN-10737,2026-01-29,19:31:20,Manila,Mark,Onion Rings,Side,75.0,3,225.0,GoTyme,3
+TXN-10738,2026-03-24,18:43:39,Manila,Mark,Iced Tea,Beverage,50.0,4,200.0,GoTyme,2
+TXN-10739,2026-01-06,12:24:59,Taguig,Mark,Double Cheeseburger,Food,150.0,3,450.0,GCash,4
+TXN-10740,2026-01-17,10:10:11,Manila,Mark,Chicken Sandwich,Food,120.0,1,120.0,GCash,1
+TXN-10741,2026-01-01,18:11:34,Taguig,David,Large Fries,Side,65.0,3,195.0,GCash,4
+TXN-10742,2026-02-20,12:58:27,Taguig,John,Classic Burger,Food,100.0,2,200.0,GoTyme,4
+TXN-10743,2026-02-11,15:15:41,Manila,Sarah,Double Cheeseburger,Food,150.0,3,450.0,GCash,4
+TXN-10744,2026-01-13,12:53:36,Manila,Mark,Iced Tea,Beverage,50.0,3,150.0,GoTyme,1
+TXN-10745,2026-02-11,19:33:34,Taguig,John,Onion Rings,Side,75.0,1,75.0,Cash,1
+TXN-10746,2026-03-18,21:15:50,Manila,John,Double Cheeseburger,Food,150.0,3,450.0,GoTyme,5
+TXN-10747,2026-03-15,22:24:01,Manila,Sarah,Coke Regular,Beverage,45.0,3,135.0,Security Bank,2
+TXN-10748,2026-01-08,19:50:18,Manila,David,Onion Rings,Side,75.0,4,300.0,GCash,2
+TXN-10749,2026-04-02,19:42:38,Taguig,Jessica,Iced Tea,Beverage,50.0,4,200.0,GCash,5
+TXN-10750,2026-01-12,18:41:34,Taguig,Jessica,Chicken Sandwich,Food,120.0,2,240.0,Security Bank,5
+TXN-10751,2026-01-23,16:40:16,Manila,John,Large Fries,Side,65.0,4,260.0,GoTyme,4
+TXN-10752,2026-01-23,15:54:33,Taguig,Maria,Iced Tea,Beverage,50.0,4,200.0,Cash,5
+TXN-10753,2026-03-23,11:55:12,Taguig,Maria,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,3
+TXN-10754,2026-04-11,15:07:30,Taguig,Sarah,Classic Burger,Food,100.0,4,400.0,Security Bank,2
+TXN-10755,2026-03-09,13:00:20,Taguig,Jessica,Double Cheeseburger,Food,150.0,1,150.0,GoTyme,5
+TXN-10756,2026-01-27,22:48:21,Taguig,John,Coke Regular,Beverage,45.0,4,180.0,GCash,3
+TXN-10757,2026-03-30,10:56:12,Manila,David,Onion Rings,Side,75.0,1,75.0,GoTyme,3
+TXN-10758,2026-03-13,18:29:48,Manila,Jessica,Onion Rings,Side,75.0,1,75.0,Security Bank,3
+TXN-10759,2026-02-24,21:54:36,Manila,John,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,3
+TXN-10760,2026-02-27,10:34:22,Taguig,John,Coke Regular,Beverage,45.0,3,135.0,GCash,4
+TXN-10761,2026-02-05,21:34:20,Taguig,Mark,Double Cheeseburger,Food,150.0,1,150.0,GCash,3
+TXN-10762,2026-03-07,16:58:33,Manila,David,Classic Burger,Food,100.0,3,300.0,GCash,4
+TXN-10763,2026-03-19,12:48:11,Taguig,Mark,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,4
+TXN-10764,2026-04-01,22:27:01,Manila,Sarah,Iced Tea,Beverage,50.0,4,200.0,GCash,3
+TXN-10765,2026-01-17,21:59:37,Manila,Mark,Onion Rings,Side,75.0,2,150.0,Security Bank,2
+TXN-10766,2026-02-01,15:27:41,Manila,Mark,Classic Burger,Food,100.0,4,400.0,Security Bank,3
+TXN-10767,2026-01-30,19:40:56,Taguig,Jessica,Chicken Sandwich,Food,120.0,2,240.0,Cash,3
+TXN-10768,2026-03-01,12:11:16,Taguig,Maria,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10769,2026-02-17,18:27:19,Manila,John,Coke Regular,Beverage,45.0,4,180.0,Cash,2
+TXN-10770,2026-01-13,17:22:13,Manila,David,Onion Rings,Side,75.0,4,300.0,Security Bank,1
+TXN-10771,2026-02-20,20:54:42,Manila,Mark,Iced Tea,Beverage,50.0,2,100.0,Cash,1
+TXN-10772,2026-03-23,14:19:00,Manila,David,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,4
+TXN-10773,2026-01-05,13:55:03,Taguig,Maria,Double Cheeseburger,Food,150.0,2,300.0,Cash,4
+TXN-10774,2026-01-03,16:46:20,Taguig,Maria,Chicken Sandwich,Food,120.0,3,360.0,GCash,2
+TXN-10775,2026-04-10,17:39:57,Manila,Mark,Iced Tea,Beverage,50.0,4,200.0,Cash,5
+TXN-10776,2026-01-04,17:10:19,Manila,Sarah,Large Fries,Side,65.0,3,195.0,GCash,1
+TXN-10777,2026-02-02,21:41:17,Taguig,Mark,Coke Regular,Beverage,45.0,1,45.0,GCash,4
+TXN-10778,2026-01-02,21:17:14,Taguig,Jessica,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,1
+TXN-10779,2026-01-19,11:52:51,Manila,John,Large Fries,Side,65.0,3,195.0,GCash,2
+TXN-10780,2026-02-14,16:31:06,Manila,Sarah,Classic Burger,Food,100.0,2,200.0,GCash,2
+TXN-10781,2026-01-01,21:17:50,Manila,Mark,Coke Regular,Beverage,45.0,3,135.0,Cash,5
+TXN-10782,2026-01-16,22:31:58,Taguig,David,Classic Burger,Food,100.0,4,400.0,Security Bank,5
+TXN-10783,2026-03-08,15:43:28,Taguig,Sarah,Iced Tea,Beverage,50.0,2,100.0,GoTyme,2
+TXN-10784,2026-01-08,17:16:28,Taguig,Sarah,Onion Rings,Side,75.0,1,75.0,GCash,4
+TXN-10785,2026-03-11,17:09:47,Manila,Mark,Coke Regular,Beverage,45.0,4,180.0,GoTyme,1
+TXN-10786,2026-02-03,14:45:26,Manila,Sarah,Large Fries,Side,65.0,1,65.0,Cash,3
+TXN-10787,2026-01-09,20:50:21,Taguig,David,Onion Rings,Side,75.0,3,225.0,GCash,5
+TXN-10788,2026-01-18,18:45:03,Taguig,Maria,Double Cheeseburger,Food,150.0,4,600.0,Cash,3
+TXN-10789,2026-01-19,13:35:23,Manila,Sarah,Large Fries,Side,65.0,4,260.0,GoTyme,4
+TXN-10790,2026-03-19,21:08:02,Taguig,Maria,Chicken Sandwich,Food,120.0,1,120.0,Cash,5
+TXN-10791,2026-03-13,16:55:23,Taguig,David,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10792,2026-02-23,14:42:45,Manila,Mark,Double Cheeseburger,Food,150.0,4,600.0,Cash,4
+TXN-10793,2026-01-15,12:55:47,Taguig,John,Chicken Sandwich,Food,120.0,4,480.0,GoTyme,1
+TXN-10794,2026-01-20,20:55:20,Manila,Sarah,Coke Regular,Beverage,45.0,3,135.0,Security Bank,4
+TXN-10795,2026-03-06,15:15:30,Manila,John,Double Cheeseburger,Food,150.0,1,150.0,Cash,5
+TXN-10796,2026-03-27,12:40:15,Manila,David,Iced Tea,Beverage,50.0,4,200.0,Cash,2
+TXN-10797,2026-03-09,10:34:00,Manila,Sarah,Large Fries,Side,65.0,2,130.0,Security Bank,1
+TXN-10798,2026-01-10,17:21:40,Manila,Maria,Onion Rings,Side,75.0,2,150.0,Security Bank,3
+TXN-10799,2026-02-28,14:23:57,Manila,Jessica,Double Cheeseburger,Food,150.0,2,300.0,Cash,5
+TXN-10800,2026-03-09,16:03:42,Manila,John,Large Fries,Side,65.0,2,130.0,Security Bank,2
+TXN-10801,2026-02-25,10:45:50,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,GCash,4
+TXN-10802,2026-01-13,11:17:48,Manila,John,Large Fries,Side,65.0,4,260.0,GoTyme,2
+TXN-10803,2026-02-27,19:02:10,Manila,Sarah,Onion Rings,Side,75.0,1,75.0,GoTyme,5
+TXN-10804,2026-03-21,13:18:01,Taguig,Mark,Large Fries,Side,65.0,4,260.0,GoTyme,5
+TXN-10805,2026-01-09,22:54:08,Taguig,Maria,Chicken Sandwich,Food,120.0,3,360.0,GCash,2
+TXN-10806,2026-02-04,15:47:05,Taguig,John,Onion Rings,Side,75.0,2,150.0,Security Bank,4
+TXN-10807,2026-03-02,20:04:31,Manila,Jessica,Coke Regular,Beverage,45.0,3,135.0,Security Bank,2
+TXN-10808,2026-03-14,22:06:14,Taguig,Jessica,Classic Burger,Food,100.0,4,400.0,Cash,5
+TXN-10809,2026-02-08,22:43:06,Manila,David,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,5
+TXN-10810,2026-03-21,13:22:32,Manila,Sarah,Coke Regular,Beverage,45.0,3,135.0,Cash,3
+TXN-10811,2026-01-22,17:21:27,Manila,John,Large Fries,Side,65.0,1,65.0,GCash,3
+TXN-10812,2026-02-14,11:01:21,Manila,David,Onion Rings,Side,75.0,3,225.0,GoTyme,1
+TXN-10813,2026-03-01,13:12:02,Taguig,John,Classic Burger,Food,100.0,1,100.0,GoTyme,5
+TXN-10814,2026-01-26,20:11:49,Taguig,Sarah,Chicken Sandwich,Food,120.0,1,120.0,GoTyme,3
+TXN-10815,2026-03-20,13:02:51,Manila,Jessica,Coke Regular,Beverage,45.0,2,90.0,Security Bank,2
+TXN-10816,2026-03-24,10:58:22,Manila,Mark,Coke Regular,Beverage,45.0,1,45.0,Cash,4
+TXN-10817,2026-01-08,21:01:00,Manila,Jessica,Classic Burger,Food,100.0,2,200.0,Cash,2
+TXN-10818,2026-04-11,15:37:32,Taguig,David,Iced Tea,Beverage,50.0,4,200.0,GCash,4
+TXN-10819,2026-01-12,21:30:27,Manila,Maria,Large Fries,Side,65.0,4,260.0,Security Bank,3
+TXN-10820,2026-02-17,17:50:26,Manila,Mark,Classic Burger,Food,100.0,2,200.0,GCash,1
+TXN-10821,2026-02-14,18:25:46,Taguig,David,Coke Regular,Beverage,45.0,2,90.0,Cash,2
+TXN-10822,2026-01-19,21:13:29,Taguig,Sarah,Double Cheeseburger,Food,150.0,3,450.0,Cash,2
+TXN-10823,2026-02-10,14:01:15,Manila,Mark,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,2
+TXN-10824,2026-03-15,15:00:03,Taguig,David,Classic Burger,Food,100.0,3,300.0,Security Bank,4
+TXN-10825,2026-02-20,18:10:19,Taguig,Sarah,Iced Tea,Beverage,50.0,4,200.0,Cash,3
+TXN-10826,2026-03-19,12:47:58,Manila,Jessica,Coke Regular,Beverage,45.0,3,135.0,GoTyme,2
+TXN-10827,2026-01-07,15:30:42,Taguig,Maria,Large Fries,Side,65.0,1,65.0,Security Bank,2
+TXN-10828,2026-02-13,22:05:48,Manila,Sarah,Coke Regular,Beverage,45.0,1,45.0,GCash,1
+TXN-10829,2026-01-30,11:48:57,Taguig,John,Large Fries,Side,65.0,3,195.0,Security Bank,1
+TXN-10830,2026-02-17,19:33:47,Manila,Sarah,Classic Burger,Food,100.0,1,100.0,Security Bank,3
+TXN-10831,2026-01-02,14:01:44,Manila,Sarah,Large Fries,Side,65.0,4,260.0,Cash,3
+TXN-10832,2026-04-01,18:33:27,Manila,Maria,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10833,2026-01-21,15:13:31,Taguig,John,Onion Rings,Side,75.0,4,300.0,Security Bank,1
+TXN-10834,2026-02-27,16:45:06,Manila,David,Onion Rings,Side,75.0,2,150.0,Cash,5
+TXN-10835,2026-02-21,14:02:24,Taguig,David,Iced Tea,Beverage,50.0,2,100.0,Cash,4
+TXN-10836,2026-01-13,12:18:56,Manila,Sarah,Iced Tea,Beverage,50.0,2,100.0,Cash,5
+TXN-10837,2026-03-16,22:59:07,Manila,John,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,2
+TXN-10838,2026-03-18,17:53:38,Taguig,John,Iced Tea,Beverage,50.0,1,50.0,GoTyme,5
+TXN-10839,2026-01-18,20:56:24,Manila,Maria,Classic Burger,Food,100.0,3,300.0,Security Bank,3
+TXN-10840,2026-02-20,15:36:59,Manila,Jessica,Coke Regular,Beverage,45.0,1,45.0,Cash,4
+TXN-10841,2026-01-08,11:27:54,Taguig,David,Coke Regular,Beverage,45.0,4,180.0,GoTyme,2
+TXN-10842,2026-02-25,15:53:00,Manila,Maria,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,5
+TXN-10843,2026-03-14,17:59:51,Manila,Mark,Iced Tea,Beverage,50.0,1,50.0,Cash,4
+TXN-10844,2026-04-08,18:41:50,Manila,David,Large Fries,Side,65.0,4,260.0,GCash,4
+TXN-10845,2026-02-07,15:51:07,Manila,Maria,Double Cheeseburger,Food,150.0,2,300.0,Cash,2
+TXN-10846,2026-01-12,21:34:42,Taguig,David,Large Fries,Side,65.0,2,130.0,Cash,5
+TXN-10847,2026-01-23,21:32:13,Taguig,Jessica,Large Fries,Side,65.0,2,130.0,GoTyme,4
+TXN-10848,2026-03-14,10:55:48,Manila,Mark,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,4
+TXN-10849,2026-02-06,13:44:01,Taguig,Jessica,Coke Regular,Beverage,45.0,4,180.0,Security Bank,1
+TXN-10850,2026-02-07,19:55:52,Manila,Mark,Onion Rings,Side,75.0,4,300.0,GoTyme,4
+TXN-10851,2026-03-04,22:09:27,Taguig,Sarah,Iced Tea,Beverage,50.0,1,50.0,Cash,1
+TXN-10852,2026-03-21,11:26:27,Manila,Maria,Large Fries,Side,65.0,3,195.0,GCash,5
+TXN-10853,2026-03-23,19:08:37,Manila,Mark,Chicken Sandwich,Food,120.0,2,240.0,Cash,5
+TXN-10854,2026-03-28,15:25:01,Manila,Jessica,Coke Regular,Beverage,45.0,3,135.0,Cash,5
+TXN-10855,2026-02-15,18:24:42,Manila,David,Onion Rings,Side,75.0,4,300.0,GCash,3
+TXN-10856,2026-03-09,12:13:26,Manila,Mark,Large Fries,Side,65.0,4,260.0,GoTyme,5
+TXN-10857,2026-02-28,18:41:06,Manila,Maria,Large Fries,Side,65.0,1,65.0,Security Bank,4
+TXN-10858,2026-04-02,20:20:36,Taguig,Mark,Double Cheeseburger,Food,150.0,1,150.0,GoTyme,2
+TXN-10859,2026-02-24,19:31:36,Manila,John,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10860,2026-03-24,14:24:42,Taguig,David,Coke Regular,Beverage,45.0,2,90.0,Cash,3
+TXN-10861,2026-03-28,20:52:16,Manila,Maria,Onion Rings,Side,75.0,2,150.0,Security Bank,5
+TXN-10862,2026-03-21,14:43:43,Taguig,Maria,Large Fries,Side,65.0,3,195.0,Security Bank,5
+TXN-10863,2026-01-19,21:31:43,Taguig,Sarah,Coke Regular,Beverage,45.0,4,180.0,GoTyme,2
+TXN-10864,2026-01-22,17:56:45,Taguig,Jessica,Coke Regular,Beverage,45.0,4,180.0,GCash,2
+TXN-10865,2026-01-27,10:36:07,Manila,Sarah,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10866,2026-01-02,14:58:06,Manila,Maria,Iced Tea,Beverage,50.0,2,100.0,GCash,1
+TXN-10867,2026-02-05,11:13:31,Taguig,David,Double Cheeseburger,Food,150.0,4,600.0,Security Bank,5
+TXN-10868,2026-04-10,13:36:53,Manila,Mark,Onion Rings,Side,75.0,1,75.0,GoTyme,3
+TXN-10869,2026-01-16,15:01:23,Taguig,Mark,Large Fries,Side,65.0,4,260.0,Cash,4
+TXN-10870,2026-01-03,16:29:32,Manila,David,Coke Regular,Beverage,45.0,4,180.0,GoTyme,4
+TXN-10871,2026-01-03,21:58:28,Taguig,Maria,Large Fries,Side,65.0,2,130.0,Security Bank,3
+TXN-10872,2026-03-14,11:10:24,Taguig,Mark,Classic Burger,Food,100.0,2,200.0,Cash,5
+TXN-10873,2026-01-17,10:41:34,Manila,Mark,Onion Rings,Side,75.0,1,75.0,Cash,3
+TXN-10874,2026-02-14,17:36:35,Taguig,Mark,Coke Regular,Beverage,45.0,1,45.0,GCash,5
+TXN-10875,2026-02-24,15:46:34,Manila,Jessica,Large Fries,Side,65.0,3,195.0,Cash,2
+TXN-10876,2026-02-12,14:22:30,Taguig,Jessica,Double Cheeseburger,Food,150.0,4,600.0,Cash,3
+TXN-10877,2026-04-06,20:21:19,Taguig,John,Iced Tea,Beverage,50.0,2,100.0,GoTyme,5
+TXN-10878,2026-02-20,15:23:41,Manila,Sarah,Classic Burger,Food,100.0,1,100.0,Security Bank,3
+TXN-10879,2026-03-05,14:23:04,Manila,David,Onion Rings,Side,75.0,3,225.0,GCash,3
+TXN-10880,2026-01-12,18:34:24,Manila,David,Classic Burger,Food,100.0,3,300.0,GoTyme,5
+TXN-10881,2026-02-17,22:08:27,Taguig,David,Double Cheeseburger,Food,150.0,2,300.0,Cash,5
+TXN-10882,2026-03-15,17:46:49,Manila,John,Onion Rings,Side,75.0,2,150.0,Cash,1
+TXN-10883,2026-03-07,12:00:49,Taguig,Jessica,Classic Burger,Food,100.0,3,300.0,GCash,3
+TXN-10884,2026-02-05,14:58:14,Taguig,Maria,Chicken Sandwich,Food,120.0,1,120.0,Security Bank,4
+TXN-10885,2026-01-22,22:19:07,Manila,Maria,Double Cheeseburger,Food,150.0,3,450.0,GCash,3
+TXN-10886,2026-01-03,12:29:50,Manila,John,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,3
+TXN-10887,2026-01-05,15:35:23,Taguig,Maria,Double Cheeseburger,Food,150.0,4,600.0,GCash,5
+TXN-10888,2026-03-02,19:04:31,Taguig,David,Chicken Sandwich,Food,120.0,2,240.0,Cash,3
+TXN-10889,2026-02-08,19:52:20,Manila,Sarah,Chicken Sandwich,Food,120.0,1,120.0,GoTyme,3
+TXN-10890,2026-02-13,19:32:42,Manila,Mark,Large Fries,Side,65.0,1,65.0,Cash,4
+TXN-10891,2026-01-04,21:07:57,Manila,Jessica,Coke Regular,Beverage,45.0,4,180.0,Security Bank,5
+TXN-10892,2026-04-02,10:20:53,Manila,Jessica,Iced Tea,Beverage,50.0,3,150.0,Cash,3
+TXN-10893,2026-02-15,17:47:20,Manila,John,Classic Burger,Food,100.0,2,200.0,Cash,2
+TXN-10894,2026-02-12,13:49:35,Taguig,Jessica,Large Fries,Side,65.0,3,195.0,GCash,1
+TXN-10895,2026-03-15,14:11:33,Taguig,David,Classic Burger,Food,100.0,3,300.0,Cash,4
+TXN-10896,2026-02-17,16:54:50,Taguig,Maria,Iced Tea,Beverage,50.0,3,150.0,GoTyme,3
+TXN-10897,2026-02-22,18:18:32,Taguig,David,Coke Regular,Beverage,45.0,1,45.0,GoTyme,2
+TXN-10898,2026-01-06,21:05:40,Manila,John,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,3
+TXN-10899,2026-01-30,11:29:29,Manila,David,Coke Regular,Beverage,45.0,1,45.0,GoTyme,3
+TXN-10900,2026-02-22,13:24:37,Manila,Maria,Chicken Sandwich,Food,120.0,4,480.0,GCash,5
+TXN-10901,2026-01-17,18:54:56,Taguig,Sarah,Iced Tea,Beverage,50.0,2,100.0,Security Bank,5
+TXN-10902,2026-01-05,12:18:16,Taguig,John,Coke Regular,Beverage,45.0,2,90.0,GoTyme,5
+TXN-10903,2026-01-21,16:19:39,Manila,Sarah,Large Fries,Side,65.0,3,195.0,GCash,2
+TXN-10904,2026-04-03,13:58:30,Manila,Mark,Onion Rings,Side,75.0,4,300.0,GoTyme,3
+TXN-10905,2026-01-09,12:17:19,Taguig,Sarah,Large Fries,Side,65.0,4,260.0,GoTyme,1
+TXN-10906,2026-03-03,17:24:25,Taguig,Mark,Classic Burger,Food,100.0,4,400.0,Cash,4
+TXN-10907,2026-02-11,15:35:39,Manila,Mark,Large Fries,Side,65.0,3,195.0,GoTyme,5
+TXN-10908,2026-04-11,17:54:09,Manila,Sarah,Iced Tea,Beverage,50.0,3,150.0,GoTyme,5
+TXN-10909,2026-01-25,14:09:14,Taguig,John,Double Cheeseburger,Food,150.0,2,300.0,GCash,3
+TXN-10910,2026-03-05,20:50:04,Manila,Maria,Classic Burger,Food,100.0,1,100.0,GCash,3
+TXN-10911,2026-02-27,21:52:30,Manila,David,Coke Regular,Beverage,45.0,4,180.0,Cash,2
+TXN-10912,2026-03-29,16:03:01,Manila,David,Classic Burger,Food,100.0,4,400.0,GoTyme,2
+TXN-10913,2026-04-08,20:55:40,Taguig,Maria,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10914,2026-01-21,16:02:46,Taguig,Mark,Chicken Sandwich,Food,120.0,4,480.0,GoTyme,3
+TXN-10915,2026-03-14,12:42:14,Taguig,Mark,Coke Regular,Beverage,45.0,3,135.0,Security Bank,1
+TXN-10916,2026-03-03,21:19:53,Taguig,John,Classic Burger,Food,100.0,3,300.0,Security Bank,4
+TXN-10917,2026-01-20,15:00:54,Taguig,Jessica,Coke Regular,Beverage,45.0,4,180.0,Cash,3
+TXN-10918,2026-01-08,22:17:36,Taguig,Sarah,Coke Regular,Beverage,45.0,3,135.0,Cash,3
+TXN-10919,2026-03-26,17:40:02,Taguig,Mark,Coke Regular,Beverage,45.0,3,135.0,Cash,2
+TXN-10920,2026-02-11,13:52:40,Manila,David,Chicken Sandwich,Food,120.0,4,480.0,GCash,4
+TXN-10921,2026-01-26,18:10:06,Manila,John,Iced Tea,Beverage,50.0,2,100.0,GCash,5
+TXN-10922,2026-03-03,15:27:24,Manila,Sarah,Large Fries,Side,65.0,1,65.0,GCash,3
+TXN-10923,2026-03-02,12:06:17,Manila,John,Coke Regular,Beverage,45.0,3,135.0,Cash,5
+TXN-10924,2026-02-26,15:11:43,Manila,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GoTyme,3
+TXN-10925,2026-03-05,13:03:00,Manila,Sarah,Iced Tea,Beverage,50.0,3,150.0,Security Bank,5
+TXN-10926,2026-03-12,11:15:00,Manila,Maria,Onion Rings,Side,75.0,3,225.0,Cash,4
+TXN-10927,2026-02-04,13:31:43,Taguig,Mark,Chicken Sandwich,Food,120.0,1,120.0,GCash,2
+TXN-10928,2026-02-07,12:39:45,Taguig,John,Classic Burger,Food,100.0,3,300.0,GCash,4
+TXN-10929,2026-02-16,17:02:58,Manila,John,Chicken Sandwich,Food,120.0,1,120.0,Cash,1
+TXN-10930,2026-02-28,18:46:22,Manila,Maria,Classic Burger,Food,100.0,1,100.0,Cash,2
+TXN-10931,2026-01-24,16:41:39,Taguig,David,Chicken Sandwich,Food,120.0,1,120.0,GCash,4
+TXN-10932,2026-04-10,10:55:14,Manila,David,Classic Burger,Food,100.0,2,200.0,GoTyme,1
+TXN-10933,2026-01-05,17:27:29,Manila,Mark,Coke Regular,Beverage,45.0,4,180.0,GCash,3
+TXN-10934,2026-02-02,12:45:05,Taguig,Mark,Large Fries,Side,65.0,2,130.0,GCash,3
+TXN-10935,2026-03-29,19:31:36,Manila,Jessica,Classic Burger,Food,100.0,4,400.0,Cash,5
+TXN-10936,2026-03-05,16:11:22,Taguig,Maria,Classic Burger,Food,100.0,4,400.0,GoTyme,2
+TXN-10937,2026-03-19,17:23:15,Manila,David,Double Cheeseburger,Food,150.0,1,150.0,GCash,3
+TXN-10938,2026-01-23,12:48:39,Taguig,Sarah,Classic Burger,Food,100.0,3,300.0,GCash,2
+TXN-10939,2026-03-26,17:02:48,Taguig,John,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,3
+TXN-10940,2026-02-23,18:25:05,Taguig,Mark,Onion Rings,Side,75.0,3,225.0,Cash,5
+TXN-10941,2026-02-16,22:02:56,Manila,John,Coke Regular,Beverage,45.0,4,180.0,Security Bank,4
+TXN-10942,2026-01-28,18:30:17,Taguig,John,Double Cheeseburger,Food,150.0,1,150.0,Security Bank,5
+TXN-10943,2026-01-19,18:27:58,Manila,Jessica,Large Fries,Side,65.0,3,195.0,GCash,1
+TXN-10944,2026-03-31,17:11:58,Manila,David,Iced Tea,Beverage,50.0,2,100.0,Cash,3
+TXN-10945,2026-03-08,10:50:00,Manila,Mark,Coke Regular,Beverage,45.0,3,135.0,GoTyme,1
+TXN-10946,2026-02-12,21:05:44,Manila,John,Double Cheeseburger,Food,150.0,1,150.0,GCash,1
+TXN-10947,2026-01-02,20:38:46,Taguig,Mark,Coke Regular,Beverage,45.0,2,90.0,GoTyme,2
+TXN-10948,2026-03-31,17:24:37,Taguig,Sarah,Coke Regular,Beverage,45.0,3,135.0,GoTyme,3
+TXN-10949,2026-03-17,13:08:04,Manila,Jessica,Coke Regular,Beverage,45.0,3,135.0,Cash,1
+TXN-10950,2026-03-30,12:02:35,Manila,Sarah,Onion Rings,Side,75.0,3,225.0,Security Bank,4
+TXN-10951,2026-03-05,14:28:27,Taguig,Mark,Large Fries,Side,65.0,3,195.0,Cash,1
+TXN-10952,2026-02-23,22:30:25,Manila,Mark,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,4
+TXN-10953,2026-02-05,20:51:10,Taguig,David,Chicken Sandwich,Food,120.0,2,240.0,GCash,2
+TXN-10954,2026-02-17,17:59:52,Manila,John,Double Cheeseburger,Food,150.0,4,600.0,GoTyme,1
+TXN-10955,2026-03-23,13:42:39,Manila,John,Coke Regular,Beverage,45.0,2,90.0,GCash,5
+TXN-10956,2026-03-27,19:30:11,Taguig,Sarah,Double Cheeseburger,Food,150.0,2,300.0,GCash,2
+TXN-10957,2026-03-30,21:35:57,Manila,Jessica,Onion Rings,Side,75.0,2,150.0,Cash,4
+TXN-10958,2026-01-08,16:56:05,Taguig,Maria,Onion Rings,Side,75.0,4,300.0,GoTyme,2
+TXN-10959,2026-02-07,16:41:44,Manila,John,Classic Burger,Food,100.0,1,100.0,Security Bank,1
+TXN-10960,2026-03-20,11:15:22,Manila,David,Onion Rings,Side,75.0,4,300.0,GoTyme,3
+TXN-10961,2026-03-09,14:26:06,Manila,Sarah,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10962,2026-03-08,20:34:47,Taguig,Sarah,Large Fries,Side,65.0,3,195.0,Security Bank,4
+TXN-10963,2026-03-20,11:58:40,Manila,Maria,Double Cheeseburger,Food,150.0,3,450.0,Cash,4
+TXN-10964,2026-03-02,19:49:46,Manila,David,Iced Tea,Beverage,50.0,2,100.0,GoTyme,3
+TXN-10965,2026-01-21,12:30:55,Manila,Jessica,Large Fries,Side,65.0,3,195.0,GoTyme,4
+TXN-10966,2026-01-20,22:39:54,Manila,David,Onion Rings,Side,75.0,2,150.0,GCash,2
+TXN-10967,2026-01-11,10:33:18,Taguig,Jessica,Large Fries,Side,65.0,3,195.0,GoTyme,5
+TXN-10968,2026-04-01,20:26:56,Taguig,David,Large Fries,Side,65.0,4,260.0,Security Bank,5
+TXN-10969,2026-01-23,19:47:06,Manila,David,Large Fries,Side,65.0,1,65.0,GCash,2
+TXN-10970,2026-03-28,14:37:56,Taguig,Mark,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10971,2026-01-12,14:56:22,Manila,Sarah,Iced Tea,Beverage,50.0,4,200.0,GCash,1
+TXN-10972,2026-02-04,13:19:23,Manila,David,Coke Regular,Beverage,45.0,4,180.0,Security Bank,2
+TXN-10973,2026-03-01,13:28:03,Manila,Maria,Large Fries,Side,65.0,2,130.0,Security Bank,4
+TXN-10974,2026-01-21,16:48:30,Taguig,David,Classic Burger,Food,100.0,2,200.0,GCash,2
+TXN-10975,2026-02-04,13:53:13,Taguig,John,Onion Rings,Side,75.0,2,150.0,Cash,3
+TXN-10976,2026-03-14,21:50:02,Taguig,Sarah,Large Fries,Side,65.0,3,195.0,GCash,4
+TXN-10977,2026-03-04,15:39:50,Taguig,John,Iced Tea,Beverage,50.0,2,100.0,Cash,3
+TXN-10978,2026-01-11,18:11:58,Taguig,Sarah,Coke Regular,Beverage,45.0,4,180.0,GCash,4
+TXN-10979,2026-03-27,17:43:19,Taguig,John,Onion Rings,Side,75.0,1,75.0,Security Bank,5
+TXN-10980,2026-02-01,22:57:40,Taguig,David,Chicken Sandwich,Food,120.0,3,360.0,GoTyme,2
+TXN-10981,2026-02-07,14:14:41,Taguig,David,Coke Regular,Beverage,45.0,2,90.0,GoTyme,1
+TXN-10982,2026-01-13,21:13:50,Taguig,Mark,Classic Burger,Food,100.0,3,300.0,Cash,4
+TXN-10983,2026-02-27,14:11:38,Manila,Maria,Large Fries,Side,65.0,3,195.0,Cash,4
+TXN-10984,2026-01-20,13:40:44,Taguig,John,Iced Tea,Beverage,50.0,2,100.0,Cash,3
+TXN-10985,2026-02-24,18:40:09,Taguig,Jessica,Chicken Sandwich,Food,120.0,3,360.0,Security Bank,5
+TXN-10986,2026-02-10,15:45:49,Taguig,Mark,Iced Tea,Beverage,50.0,1,50.0,GCash,3
+TXN-10987,2026-03-28,11:43:00,Taguig,John,Chicken Sandwich,Food,120.0,4,480.0,Security Bank,3
+TXN-10988,2026-01-21,14:07:51,Taguig,John,Onion Rings,Side,75.0,4,300.0,GoTyme,5
+TXN-10989,2026-01-13,13:33:47,Taguig,Mark,Chicken Sandwich,Food,120.0,1,120.0,Cash,1
+TXN-10990,2026-04-08,21:41:39,Taguig,David,Classic Burger,Food,100.0,3,300.0,GCash,3
+TXN-10991,2026-01-27,18:47:26,Taguig,John,Classic Burger,Food,100.0,2,200.0,GoTyme,3
+TXN-10992,2026-03-05,10:03:35,Taguig,David,Double Cheeseburger,Food,150.0,3,450.0,GoTyme,4
+TXN-10993,2026-02-22,14:55:26,Taguig,Mark,Classic Burger,Food,100.0,1,100.0,GoTyme,5
+TXN-10994,2026-02-09,18:32:25,Taguig,David,Coke Regular,Beverage,45.0,3,135.0,Security Bank,2
+TXN-10995,2026-02-10,12:20:53,Manila,Sarah,Chicken Sandwich,Food,120.0,4,480.0,Cash,1
+TXN-10996,2026-04-11,15:00:48,Manila,Jessica,Classic Burger,Food,100.0,3,300.0,GoTyme,1
+TXN-10997,2026-03-12,14:46:48,Taguig,John,Onion Rings,Side,75.0,1,75.0,Cash,5
+TXN-10998,2026-02-04,21:33:35,Taguig,Maria,Iced Tea,Beverage,50.0,4,200.0,Security Bank,4
+TXN-10999,2026-02-14,16:30:31,Manila,Jessica,Iced Tea,Beverage,50.0,3,150.0,GoTyme,4
